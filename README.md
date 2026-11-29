@@ -6,7 +6,7 @@
 <div align="center">
 
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,45:101B3D,100:05D9E8&text=GOKUL%20KARPURAPU&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=AI%20DEVELOPER%20%7C%20PRODUCT%20BUILDER&descSize=16&descAlignY=58&animation=fadeIn"
+    src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/profile-banner.svg"
     width="100%"
     alt="Gokul Karpurapu — AI Developer and Product Builder"
   />
