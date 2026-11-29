@@ -6,8 +6,6 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/hero-light.svg">
     <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/hero-dark.svg" width="100%" alt="Gokul Labs — AI Developer and Product Builder">
   </picture>
-  <br/>
-  <img src="https://raw.githubusercontent.com/gokul1599/Gokul_portfolio/main/assets/gokul-portrait.jpg" width="180" alt="Gokul Karpurapu — profile portrait">
   <br/><br/>
   <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://github.com/gokul1599?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Projects"></a>
