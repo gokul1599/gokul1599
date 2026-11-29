@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="108" viewBox="0 0 1200 108" role="img" aria-label="Section divider">
+<defs><linearGradient id="g" x2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#fb7185"/></linearGradient></defs>
+<rect width="1200" height="108" rx="14" fill="#0b1220"/><path d="M0 1H1200" stroke="url(#g)" stroke-width="2"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="34" y="42" fill="#67e8f9" font-size="12" font-weight="700" letter-spacing="3">GOKUL LABS / FIELD NOTES</text><text x="34" y="76" fill="#e2e8f0" font-size="23" font-weight="700">Curiosity, engineered into things people can use.</text><text x="1164" y="62" text-anchor="end" fill="#64748b" font-size="12" letter-spacing="2">EST. 2026</text></g>
+<path d="M0 107H1200" stroke="#334155" stroke-opacity=".7"/></svg>
