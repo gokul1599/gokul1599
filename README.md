@@ -58,14 +58,14 @@ I'm a **Computer Science student, AI Developer & Product Builder** interested in
     <td width="50%" valign="top">
       <h3>🌾 ACREVIA</h3>
       <strong>Multilingual Agricultural Intelligence</strong><br/><br/>
-      A Telangana-first agricultural intelligence platform combining computer vision, climate-risk modeling, multimodal RAG, geospatial intelligence, and agronomist-supported decision workflows.
+      A Telangana-first platform for cotton, rice, and chilli that brings together crop-image analysis, climate-risk signals, multilingual agricultural knowledge, geospatial data, and expert-supported workflows.
       <br/><br/>
       <a href="https://github.com/gokul1599/ACREVIA"><img src="https://img.shields.io/badge/Explore_Project-ACREVIA-0E7490?style=flat-square&logo=github&logoColor=white" alt="Explore ACREVIA"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>🌧️ MonsoonVerse</h3>
       <strong>AI-Powered Climate Digital Twin</strong><br/><br/>
-      A climate modeling project focused on learning spatiotemporal atmospheric dynamics over India and presenting deterministic forecasts through a scientific dashboard.
+      A scientific climate digital twin using a local spatiotemporal ResNet model to produce deterministic atmospheric rollouts over India, with a FastAPI backend and interactive React dashboard.
       <br/><br/>
       <a href="https://github.com/gokul1599/devforge_climate_twin"><img src="https://img.shields.io/badge/Explore_Project-MonsoonVerse-0E7490?style=flat-square&logo=github&logoColor=white" alt="Explore MonsoonVerse"/></a>
     </td>
@@ -80,13 +80,13 @@ I'm a **Computer Science student, AI Developer & Product Builder** interested in
   <tr>
     <td width="50%" valign="top">
       <h3>🛡️ AheadGuard AI</h3>
-      AI-assisted web investigation platform with a browser extension, API, and security-focused workflows.
+      A pre-action digital safety platform that inspects suspicious destinations in a read-only browser sandbox, separates observed evidence from AI interpretation, and includes a Chrome extension.
       <br/><br/>
       <a href="https://github.com/gokul1599/AheadGuard-Ai">Repository ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3>🚀 VALTORA</h3>
-      AI-powered startup co-founder concept for exploring and developing startup ideas.
+      An AI co-founder platform that turns startup ideas into structured assets, including market research, personas, competitor analysis, MVP plans, architecture, and roadmaps.
       <br/><br/>
       <a href="https://valtora-swart.vercel.app">Live project ↗</a> · <a href="https://github.com/gokul1599/valtora">Repository ↗</a>
     </td>
@@ -94,13 +94,13 @@ I'm a **Computer Science student, AI Developer & Product Builder** interested in
   <tr>
     <td width="50%" valign="top">
       <h3>🧭 DEVYATRA</h3>
-      Temple and destination discovery experience focused on exploring places across India.
+      An India-focused temple and pilgrimage explorer with destination discovery, verification labels, multilingual navigation, and an AI-assisted planning experience.
       <br/><br/>
       <a href="https://templeora.vercel.app">Live project ↗</a> · <a href="https://github.com/gokul1599/DEVYATRA">Repository ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Teluguva</h3>
-      A digital experience built with Telugu users in mind.
+      A Telugu-first accessibility-focused app for understanding English documents, notices, bills, and messages through Telugu translation, audio, OCR, and document Q&A.
       <br/><br/>
       <a href="https://teluguva.vercel.app">Live project ↗</a> · <a href="https://github.com/gokul1599/teluguva">Repository ↗</a>
     </td>
@@ -108,7 +108,7 @@ I'm a **Computer Science student, AI Developer & Product Builder** interested in
   <tr>
     <td width="50%" valign="top">
       <h3>🧩 LifeHub</h3>
-      A digital platform designed around useful everyday experiences and services.
+      An early-stage repository; project details will be added when its scope and implementation are documented.
       <br/><br/>
       <a href="https://lifehub-sage.vercel.app">Live project ↗</a> · <a href="https://github.com/gokul1599/lifehub">Repository ↗</a>
     </td>
