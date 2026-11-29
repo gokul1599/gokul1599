@@ -8,6 +8,11 @@ on:
     branches:
       - main
 
+# Serialize all runs that publish to the shared output branch.
+concurrency:
+  group: contribution-snake-output
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
