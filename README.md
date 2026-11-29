@@ -23,6 +23,9 @@
   <a href="https://github.com/gokul1599?tab=repositories">
     <img src="https://img.shields.io/badge/Explore-My_Repositories-101B3D?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
   </a>
+  <a href="https://gokul-labs.vercel.app">
+    <img src="https://img.shields.io/badge/Explore-Gokul_Labs-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Personal portfolio"/>
+  </a>
   <a href="https://www.linkedin.com/in/gokul-karpurapu-8b234141b/">
     <img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -108,15 +111,15 @@ I'm a **Computer Science student, AI Developer & Product Builder** interested in
   <tr>
     <td width="50%" valign="top">
       <h3>🧩 LifeHub</h3>
-      An early-stage repository; project details will be added when its scope and implementation are documented.
+      A personal productivity workspace bringing schedules, agenda timelines, expense logs, habits, and tasks into a responsive, offline-first dashboard.
       <br/><br/>
       <a href="https://lifehub-sage.vercel.app">Live project ↗</a> · <a href="https://github.com/gokul1599/lifehub">Repository ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧪 More experiments</h3>
-      Explore prototypes, experiments, and other work across my repositories.
+      <h3>✨ Gokul Labs</h3>
+      My digital product studio and portfolio, bringing together live products, engineering case studies, architecture decisions, and the Build → Learn → Repeat philosophy.
       <br/><br/>
-      <a href="https://github.com/gokul1599?tab=repositories">Browse all repositories ↗</a>
+      <a href="https://gokul-labs.vercel.app">Visit portfolio ↗</a> · <a href="https://github.com/gokul1599/Gokul_portfolio">Repository ↗</a>
     </td>
   </tr>
 </table>
