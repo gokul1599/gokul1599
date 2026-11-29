@@ -9,11 +9,10 @@
   <br/>
   <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://github.com/gokul1599?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Projects"></a>
-  <a href="https://www.instagram.com/buildweb.lab/"><img src="https://img.shields.io/badge/BUILDWEB.LAB-DB2777?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.instagram.com/gokul_satish_12/"><img src="https://img.shields.io/badge/INSTAGRAM-DB2777?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="mailto:gokulkarpurapu@gmail.com"><img src="https://img.shields.io/badge/EMAIL-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/gokul-karpurapu-8b234141b/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://gokul-labs.vercel.app/assets/resume/resume.html"><img src="https://img.shields.io/badge/RESUME-334155?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"></a>
-  <a href="https://github.com/gokul1599"><img src="https://img.shields.io/github/followers/gokul1599?style=for-the-badge&label=FOLLOW&color=0891B2" alt="GitHub followers"></a>
 </div>
 
 <p align="center">
@@ -147,7 +146,7 @@ I value projects that combine a real problem, a clear user, and an interesting e
 <div align="center">
   <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://github.com/gokul1599"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.instagram.com/buildweb.lab/"><img src="https://img.shields.io/badge/BUILDWEB.LAB-DB2777?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.instagram.com/gokul_satish_12/"><img src="https://img.shields.io/badge/INSTAGRAM-DB2777?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="mailto:gokulkarpurapu@gmail.com"><img src="https://img.shields.io/badge/EMAIL-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/gokul-karpurapu-8b234141b/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://gokul-labs.vercel.app/assets/resume/resume.html"><img src="https://img.shields.io/badge/RESUME-334155?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"></a>
