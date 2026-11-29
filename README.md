@@ -22,7 +22,7 @@
 
 <a id="about"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/section-editorial.svg" width="100%" alt="Gokul Labs — field notes">
+  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/section-about.svg" width="100%" alt="Gokul Labs — field notes">
 </div>
 
 ### Hello, I'm Gokul.
@@ -87,7 +87,7 @@ I study at **Scaler School of Technology** and pursue a **B.Sc. in Computer Scie
 
 <a id="activity"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/section-editorial.svg" width="100%" alt="Build log — contribution activity">
+  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/section-activity.svg" width="100%" alt="Build log — contribution activity">
 </div>
 
 <p align="center">
@@ -122,7 +122,7 @@ I study at **Scaler School of Technology** and pursue a **B.Sc. in Computer Scie
 
 <a id="connect"></a>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/section-editorial.svg" width="100%" alt="Connect — let's build something worth sharing">
+  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/section-connect.svg" width="100%" alt="Connect — let's build something worth sharing">
   <br/><br/>
   <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0B1220?style=for-the-badge&logo=vercel&logoColor=67E8F9" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/gokul-karpurapu-8b234141b/"><img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=67E8F9" alt="LinkedIn"></a>
