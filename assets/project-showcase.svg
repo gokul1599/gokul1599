@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" fill="none">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#0B1020"/><stop offset=".55" stop-color="#11152A"/><stop offset="1" stop-color="#17112B"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset=".52" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22D3EE" stop-opacity=".18"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="35"/></filter>
+</defs>
+<rect width="1200" height="520" rx="28" fill="url(#bg)"/>
+<circle cx="1080" cy="35" r="190" fill="#7C3AED" opacity=".16" filter="url(#blur)"/>
+<circle cx="110" cy="500" r="180" fill="#0891B2" opacity=".12" filter="url(#blur)"/>
+<path d="M32 1H1168" stroke="url(#line)" stroke-width="2"/>
+<text x="54" y="64" fill="#94A3B8" font-family="monospace" font-size="13" letter-spacing="3">GOKUL LABS / SELECTED WORK</text>
+<text x="54" y="111" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="32" font-weight="700">Ideas into working products.</text>
+<text x="54" y="139" fill="#94A3B8" font-family="Arial,sans-serif" font-size="15">A selection of problems, experiments and systems I am building.</text>
+<g transform="translate(54 176)">
+  <rect width="530" height="138" rx="16" fill="#151D31" stroke="#26334D"/>
+  <rect x="0" y="0" width="4" height="138" rx="2" fill="#34D399"/>
+  <text x="24" y="34" fill="#6EE7B7" font-family="monospace" font-size="11" letter-spacing="2">01 / AGRICULTURAL INTELLIGENCE</text>
+  <text x="24" y="70" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="25" font-weight="700">ACREVIA</text>
+  <text x="24" y="96" fill="#A7B4C9" font-family="Arial,sans-serif" font-size="14">Geospatial intelligence · Multimodal AI · RAG</text>
+  <text x="24" y="119" fill="#64748B" font-family="monospace" font-size="11">TELANGANA / AGRITECH</text>
+  <circle cx="482" cy="68" r="25" fill="#064E3B" opacity=".7"/><path d="M482 49c-16 8-18 24-7 33 13-3 22-18 7-33Z" stroke="#6EE7B7" stroke-width="2"/><path d="M476 83c2-13 9-21 16-26" stroke="#6EE7B7" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g transform="translate(616 176)">
+  <rect width="530" height="138" rx="16" fill="#151D31" stroke="#26334D"/>
+  <rect x="0" y="0" width="4" height="138" rx="2" fill="#FB923C"/>
+  <text x="24" y="34" fill="#FDBA74" font-family="monospace" font-size="11" letter-spacing="2">02 / DIGITAL SAFETY</text>
+  <text x="24" y="70" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="25" font-weight="700">AheadGuard AI</text>
+  <text x="24" y="96" fill="#A7B4C9" font-family="Arial,sans-serif" font-size="14">Safety-focused product exploration</text>
+  <text x="24" y="119" fill="#64748B" font-family="monospace" font-size="11">TRUST / SECURITY</text>
+  <circle cx="482" cy="68" r="25" fill="#7C2D12" opacity=".6"/><path d="M482 48l17 7v13c0 12-8 19-17 23-9-4-17-11-17-23V55l17-7Z" stroke="#FDBA74" stroke-width="2"/><path d="M474 68l6 6 11-13" stroke="#FDBA74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(54 334)">
+  <rect width="530" height="138" rx="16" fill="#151D31" stroke="#26334D"/>
+  <rect x="0" y="0" width="4" height="138" rx="2" fill="#A78BFA"/>
+  <text x="24" y="34" fill="#C4B5FD" font-family="monospace" font-size="11" letter-spacing="2">03 / AI PRODUCT EXPLORATION</text>
+  <text x="24" y="70" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="25" font-weight="700">VALTORA</text>
+  <text x="24" y="96" fill="#A7B4C9" font-family="Arial,sans-serif" font-size="14">Startup ideation · Research · MVP direction</text>
+  <text x="24" y="119" fill="#64748B" font-family="monospace" font-size="11">IDEA → PRODUCT</text>
+  <circle cx="482" cy="68" r="25" fill="#4C1D95" opacity=".65"/><path d="M470 79l12-24 12 24h-24Z" stroke="#C4B5FD" stroke-width="2" stroke-linejoin="round"/><path d="M482 63v9" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g transform="translate(616 334)">
+  <rect width="530" height="138" rx="16" fill="#151D31" stroke="#26334D"/>
+  <rect x="0" y="0" width="4" height="138" rx="2" fill="#38BDF8"/>
+  <text x="24" y="34" fill="#7DD3FC" font-family="monospace" font-size="11" letter-spacing="2">04 / CLIMATE TECHNOLOGY</text>
+  <text x="24" y="70" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="25" font-weight="700">Climate Twin</text>
+  <text x="24" y="96" fill="#A7B4C9" font-family="Arial,sans-serif" font-size="14">Geospatial data · Climate signals · Visualization</text>
+  <text x="24" y="119" fill="#64748B" font-family="monospace" font-size="11">DATA / EARTH SYSTEMS</text>
+  <circle cx="482" cy="68" r="25" fill="#0C4A6E" opacity=".7"/><circle cx="482" cy="68" r="15" stroke="#7DD3FC" stroke-width="2"/><path d="M467 68h30M482 53c7 8 7 22 0 30M482 53c-7 8-7 22 0 30" stroke="#7DD3FC" stroke-width="1.5"/>
+</g>
+</svg>
