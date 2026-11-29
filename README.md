@@ -25,6 +25,10 @@
   <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/section-about.svg" width="100%" alt="Gokul Labs — field notes">
 </div>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/terminal-lab.svg" width="100%" alt="Gokul Labs terminal profile and selected toolchain">
+</div>
+
 ### Hello, I'm Gokul.
 
 I'm a **Computer Science student, AI developer, and product builder** interested in the space where software engineering meets applied AI.
@@ -45,6 +49,10 @@ I study at **Scaler School of Technology** and pursue a **B.Sc. in Computer Scie
 <a id="work"></a>
 <div align="center">
   <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/projects-editorial.svg" width="100%" alt="Selected projects — ACREVIA, AheadGuard AI, VALTORA and Climate Twin">
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/current-workbench.svg" width="100%" alt="Current workbench: ACREVIA, applied AI research and product experiences">
 </div>
 
 ### Project index
