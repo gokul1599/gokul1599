@@ -7,6 +7,8 @@
     <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/hero-dark.svg" width="100%" alt="Gokul Labs — AI Developer and Product Builder">
   </picture>
   <br/>
+  <img src="https://raw.githubusercontent.com/gokul1599/Gokul_portfolio/main/assets/gokul-portrait.jpg" width="180" alt="Gokul Karpurapu — profile portrait">
+  <br/><br/>
   <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://github.com/gokul1599?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Projects"></a>
   <a href="https://www.instagram.com/gokul_satish_12/"><img src="https://img.shields.io/badge/INSTAGRAM-DB2777?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
@@ -81,24 +83,16 @@ I value projects that combine a real problem, a clear user, and an interesting e
 ## <a id="toolkit"></a>03 / Toolkit
 
 <div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,html,css" alt="Python, Java, JavaScript, TypeScript, HTML and CSS">
-
-**FRONTEND & CREATIVE DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs" alt="React, Next.js, Vite, Tailwind CSS and Three.js">
-
-**AI · BACKEND · DATA**
-
-<img src="https://skillicons.dev/icons?i=pytorch,fastapi,postgres,sqlite" alt="PyTorch, FastAPI, PostgreSQL and SQLite">
-
-**ENGINEERING TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode" alt="Git, GitHub, Docker, Vercel and VS Code">
-
+  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/animated-skills.svg" width="100%" alt="Animated scrolling technology skills: Python, Java, JavaScript, TypeScript, React, Next.js, PyTorch, FastAPI, PostgreSQL, Docker, Git and Three.js">
 </div>
+
+**Languages:** Python · Java · JavaScript · TypeScript · HTML · CSS
+
+**Frontend & creative development:** React · Next.js · Vite · Tailwind CSS · Three.js
+
+**AI, backend & data:** PyTorch · FastAPI · PostgreSQL · SQLite
+
+**Engineering tools:** Git · GitHub · Docker · Vercel · VS Code
 
 ---
 
