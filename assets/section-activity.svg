@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="104" viewBox="0 0 1200 104" role="img" aria-label="A visible trail of learning and shipping.">
+<defs><linearGradient id="g" x2="1"><stop stop-color="#67e8f9"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#fb7185"/></linearGradient></defs>
+<rect width="1200" height="104" rx="14" fill="#0b1220"/><path d="M0 1H1200" stroke="url(#g)" stroke-width="2"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="34" y="36" fill="#67e8f9" font-size="11" font-weight="700" letter-spacing="3">04 / BUILD LOG</text><text x="34" y="76" fill="#f1f5f9" font-size="26" font-weight="700">A visible trail of learning and shipping.</text><text x="1165" y="62" text-anchor="end" fill="#64748b" font-size="11" letter-spacing="2">G / LABS</text></g>
+<path d="M0 103H1200" stroke="#334155" stroke-opacity=".7"/></svg>
