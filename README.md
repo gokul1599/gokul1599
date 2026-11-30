@@ -1,7 +1,7 @@
 <!-- GOKUL LABS / Editorial motion profile / No personal photograph -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-hero.svg" width="100%" alt="GOKUL LABS — AI Developer and Product Builder">
+  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-terminal.svg" width="100%" alt="Animated GOKUL LABS terminal dashboard — AI Developer and Product Builder">
   <br><br>
   <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-142B46?style=for-the-badge&logo=vercel&logoColor=F8F0F3" alt="Portfolio"></a>
   <a href="https://github.com/gokul1599?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-142B46?style=for-the-badge&logo=github&logoColor=F8F0F3" alt="Projects"></a>
