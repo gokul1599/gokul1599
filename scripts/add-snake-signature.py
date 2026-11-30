@@ -221,7 +221,7 @@ def make_svg(svg: str, dark: bool) -> str:
     )
     css.append(
         f".gokul-head-glow, .gokul-head {{ transform-box: view-box; transform-origin: 0 0; "
-        f"animation: gokulHeadPath {ANIMATION_MS}ms linear infinite; }}"
+        f"animation: gokulHeadPath {ANIMATION_MS}ms linear infinite, gokulHead {ANIMATION_MS}ms linear infinite; }}"
     )
     css.append("/* GOKUL SIGNATURE END */")
     trail = f'<path class="gokul-trail" d="{path_data}" />'
