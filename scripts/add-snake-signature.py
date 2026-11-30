@@ -204,19 +204,33 @@ def make_svg(svg: str, dark: bool) -> str:
             f'width="{CELL_SIZE}" height="{CELL_SIZE}" rx="2.8" />'
         )
 
+    head_frames = []
+    for point, fraction in zip(route, progress):
+        at = DRAW_START + fraction * (DRAW_END - DRAW_START)
+        head_frames.append(
+            f"{at:.5f}% {{ transform: translate({point[0]:g}px, {point[1]:g}px); }}"
+        )
+    first_point = route[0]
+    last_point = route[-1]
+    css.append(
+        "@keyframes gokulHeadPath { "
+        + f"0%, {DRAW_START:.5f}% {{ transform: translate({first_point[0]:g}px, {first_point[1]:g}px); }} "
+        + " ".join(head_frames)
+        + f" {DRAW_END:.5f}%, 100% {{ transform: translate({last_point[0]:g}px, {last_point[1]:g}px); }}"
+        + " }"
+    )
+    css.append(
+        f".gokul-head-glow, .gokul-head {{ transform-box: view-box; transform-origin: 0 0; "
+        f"animation: gokulHeadPath {ANIMATION_MS}ms linear infinite; }}"
+    )
     css.append("/* GOKUL SIGNATURE END */")
     trail = f'<path class="gokul-trail" d="{path_data}" />'
-    motion = (
-        f'<animateMotion dur="{ANIMATION_MS}ms" repeatCount="indefinite" '
-        f'path="{path_data}" keyTimes="{route_key_times}" '
-        f'keyPoints="{route_key_points}" calcMode="linear" />'
-    )
     signature = (
         '<g id="snake-writes-gokul">'
         + trail
         + "".join(pixels)
-        + f'<circle class="gokul-head-glow" r="10">{motion}</circle>'
-        + f'<circle class="gokul-head" r="6.5">{motion}</circle>'
+        + '<circle class="gokul-head-glow" cx="0" cy="0" r="10" />'
+        + '<circle class="gokul-head" cx="0" cy="0" r="6.5" />'
         + "</g>"
     )
 
