@@ -68,15 +68,11 @@ for path in FILES:
 
     key_times = [0.0, DRAW_START / 100]
     key_points = [0.0, 0.0]
-    for p in progress[1:]:
+    for p in progress[1:-1]:
         key_times.append((DRAW_START + p * (DRAW_END - DRAW_START)) / 100)
         key_points.append(p)
     key_times.extend([DRAW_END / 100, 1.0])
     key_points.extend([1.0, 1.0])
-
-    # Duplicate start/end times are not needed; use tiny holds around the
-    # drawing interval while keeping keyTimes strictly increasing.
-    key_times[1] = DRAW_START / 100
     key_times = [f"{value:.6f}" for value in key_times]
     key_points = [f"{value:.6f}" for value in key_points]
 
@@ -102,6 +98,7 @@ for path in FILES:
             f"{reveal:.3f}%, {LOOP_END:.3f}% {{ opacity: 1; }} "
             f"100% {{ opacity: 0; }} }}"
         )
+        css_parts.append(f".ink{index} {{ animation-name: ink{index}; }}")
         rects.append(
             f'<rect class="name-pixel ink{index}" x="{x}" y="{y}" '
             f'width="{CELL_SIZE}" height="{CELL_SIZE}" rx="2.2" />'
