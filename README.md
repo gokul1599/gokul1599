@@ -3,10 +3,10 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-hero.svg" width="100%" alt="GOKUL LABS — AI Developer and Product Builder">
   <br><br>
-  <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-451126?style=for-the-badge&logo=vercel&logoColor=F8F0F3" alt="Portfolio"></a>
-  <a href="https://github.com/gokul1599?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-451126?style=for-the-badge&logo=github&logoColor=F8F0F3" alt="Projects"></a>
-  <a href="https://www.linkedin.com/in/gokul-karpurapu-8b234141b/"><img src="https://img.shields.io/badge/LINKEDIN-451126?style=for-the-badge&logo=linkedin&logoColor=F8F0F3" alt="LinkedIn"></a>
-  <a href="mailto:gokulkarpurapu@gmail.com"><img src="https://img.shields.io/badge/CONTACT-451126?style=for-the-badge&logo=gmail&logoColor=F8F0F3" alt="Email"></a>
+  <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-142B46?style=for-the-badge&logo=vercel&logoColor=F8F0F3" alt="Portfolio"></a>
+  <a href="https://github.com/gokul1599?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-142B46?style=for-the-badge&logo=github&logoColor=F8F0F3" alt="Projects"></a>
+  <a href="https://www.linkedin.com/in/gokul-karpurapu-8b234141b/"><img src="https://img.shields.io/badge/LINKEDIN-142B46?style=for-the-badge&logo=linkedin&logoColor=F8F0F3" alt="LinkedIn"></a>
+  <a href="mailto:gokulkarpurapu@gmail.com"><img src="https://img.shields.io/badge/CONTACT-142B46?style=for-the-badge&logo=gmail&logoColor=F8F0F3" alt="Email"></a>
 </div>
 
 <p align="center">
@@ -81,7 +81,7 @@
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-activity.svg" width="100%" alt="Animated build log: Learn, Build, Ship, Improve"></div>
 
 <p align="center">
-  <a href="https://github.com/gokul1599"><img width="70%" src="https://github-readme-stats.vercel.app/api?username=gokul1599&show_icons=true&hide_border=true&bg_color=190B12&title_color=E5B5C7&icon_color=C77B9B&text_color=B6A3AC&rank_icon=github&include_all_commits=true" alt="GitHub statistics"></a>
+  <a href="https://github.com/gokul1599"><img width="70%" src="https://github-readme-stats.vercel.app/api?username=gokul1599&show_icons=true&hide_border=true&bg_color=07111F&title_color=C4B5FD&icon_color=67E8F9&text_color=A9BCD3&rank_icon=github&include_all_commits=true" alt="GitHub statistics"></a>
 </p>
 
 <div align="center">
@@ -100,11 +100,11 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-footer.svg" width="100%" alt="Animated GOKUL LABS signature — Build, Learn, Repeat">
   <br><br>
-  <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-451126?style=for-the-badge&logo=vercel&logoColor=F8F0F3" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/gokul-karpurapu-8b234141b/"><img src="https://img.shields.io/badge/LINKEDIN-451126?style=for-the-badge&logo=linkedin&logoColor=F8F0F3" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/gokul_satish_12/"><img src="https://img.shields.io/badge/INSTAGRAM-451126?style=for-the-badge&logo=instagram&logoColor=F8F0F3" alt="Instagram"></a>
-  <a href="mailto:gokulkarpurapu@gmail.com"><img src="https://img.shields.io/badge/EMAIL-451126?style=for-the-badge&logo=gmail&logoColor=F8F0F3" alt="Email"></a>
-  <a href="https://gokul-labs.vercel.app/assets/resume/resume.html"><img src="https://img.shields.io/badge/RESUME-451126?style=for-the-badge&logo=readthedocs&logoColor=F8F0F3" alt="Resume"></a>
+  <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-142B46?style=for-the-badge&logo=vercel&logoColor=F8F0F3" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/gokul-karpurapu-8b234141b/"><img src="https://img.shields.io/badge/LINKEDIN-142B46?style=for-the-badge&logo=linkedin&logoColor=F8F0F3" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/gokul_satish_12/"><img src="https://img.shields.io/badge/INSTAGRAM-142B46?style=for-the-badge&logo=instagram&logoColor=F8F0F3" alt="Instagram"></a>
+  <a href="mailto:gokulkarpurapu@gmail.com"><img src="https://img.shields.io/badge/EMAIL-142B46?style=for-the-badge&logo=gmail&logoColor=F8F0F3" alt="Email"></a>
+  <a href="https://gokul-labs.vercel.app/assets/resume/resume.html"><img src="https://img.shields.io/badge/RESUME-142B46?style=for-the-badge&logo=readthedocs&logoColor=F8F0F3" alt="Resume"></a>
   <br><br>
   <sub>GOKUL LABS · INDEPENDENTLY BUILT · ALWAYS ITERATING</sub>
 </div>
