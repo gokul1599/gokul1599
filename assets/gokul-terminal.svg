@@ -30,8 +30,6 @@
 <path d="M36 110V88H58M414 88H436V110M36 532V554H58M414 554V532" fill="none" stroke="#22D3EE" stroke-width="2" opacity=".9"/>
 <defs>
   <clipPath id="portraitClip"><rect x="60" y="112" width="352" height="352" rx="8"/></clipPath>
-  <linearGradient id="scanBeam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#67E8F9" stop-opacity=".36"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
-  <linearGradient id="portraitTint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22D3EE" stop-opacity=".12"/><stop offset=".5" stop-color="#8B5CF6" stop-opacity=".04"/><stop offset="1" stop-color="#10B981" stop-opacity=".14"/></linearGradient>
 </defs>
 <rect x="55" y="107" width="362" height="362" rx="11" fill="none" stroke="url(#edge)" stroke-width="1.5" opacity=".9"/>
 <g clip-path="url(#portraitClip)">
@@ -41,26 +39,14 @@
   <circle cx="236" cy="260" r="94" fill="none" stroke="#8B5CF6" stroke-opacity=".35" stroke-width="1" stroke-dasharray="5 9"/>
   <text x="236" y="286" text-anchor="middle" fill="#DCEBFF" font-family="monospace" font-size="82" font-weight="bold" letter-spacing="-8">GK</text>
   <text x="236" y="322" text-anchor="middle" fill="#67E8F9" font-family="monospace" font-size="10" letter-spacing="4">GOKUL</text>
-  <image href="https://github.com/gokul1599.png?size=512" xlink:href="https://github.com/gokul1599.png?size=512" x="60" y="112" width="352" height="352" preserveAspectRatio="xMidYMid slice"/>
-  <rect x="60" y="112" width="352" height="352" fill="url(#portraitTint)"/>
-  <rect x="60" y="-240" width="352" height="120" fill="url(#scanBeam)" opacity=".9"><animate attributeName="y" values="-120;470;-120" dur="5.8s" repeatCount="indefinite"/></rect>
   <path d="M60 150H412M60 426H412" stroke="#67E8F9" stroke-opacity=".13" stroke-width="1"/>
   <g stroke="#67E8F9" stroke-opacity=".28" stroke-width=".8"><path d="M60 200H412M60 288H412M60 376H412" stroke-dasharray="2 7"/><path d="M148 112V464M236 112V464M324 112V464" stroke-dasharray="2 7"/></g>
 </g>
 <rect x="60" y="112" width="352" height="352" rx="8" fill="none" stroke="url(#edge)" stroke-width="2"/>
-<!-- Animated photo frame: a moving perimeter highlight and a soft focus pulse -->
-<rect x="60" y="112" width="352" height="352" rx="8" fill="none" stroke="#67E8F9" stroke-width="2.5" stroke-dasharray="46 1358" opacity=".95">
-  <animate attributeName="stroke-dashoffset" values="0;-1404" dur="7s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values=".35;1;.35" dur="3.2s" repeatCount="indefinite"/>
-</rect>
-<path d="M60 288H412" stroke="#67E8F9" stroke-width="1.4" opacity="0">
-  <animate attributeName="opacity" values="0;.65;0" dur="5.8s" repeatCount="indefinite"/>
-</path>
 <path d="M60 158V130Q60 112 78 112H106M366 112H394Q412 112 412 130V158M412 418V446Q412 464 394 464H366M106 464H78Q60 464 60 446V418" fill="none" stroke="#E0F2FE" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)"/>
-<g fill="#67E8F9" filter="url(#glow)"><circle cx="60" cy="288" r="3"><animate attributeName="r" values="2;5;2" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="412" cy="288" r="3"><animate attributeName="r" values="2;5;2" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle></g>
 <rect x="146" y="480" width="180" height="31" rx="4" fill="#0B1222" stroke="#334155"/>
 <text x="236" y="500" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="12" letter-spacing="4">GOKUL</text>
-<text x="54" y="535" fill="#64748B" font-family="monospace" font-size="9">PROFILE.FEED / LIVE SCAN</text>
+<text x="54" y="535" fill="#64748B" font-family="monospace" font-size="9">PROFILE.FEED / STATIC VISUAL</text>
 <text x="418" y="535" text-anchor="end" fill="#34D399" font-family="monospace" font-size="9">● ACTIVE</text>
 <!-- right system information -->
 <text x="476" y="103" fill="#22D3EE" font-family="monospace" font-size="11" letter-spacing="3">SYSTEM.INFO</text>
