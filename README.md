@@ -1,7 +1,9 @@
-<!-- GOKUL LABS / Editorial motion profile / No personal photograph -->
+<!-- GOKUL / Animated developer profile -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-terminal.svg" width="100%" alt="Animated GOKUL LABS terminal dashboard — AI Developer and Product Builder">
+  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-terminal.svg" width="100%" alt="Gokul — animated terminal profile">
+  <br><br>
+  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-square-profile.svg" width="260" alt="Gokul animated square profile portrait">
   <br><br>
   <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-142B46?style=for-the-badge&logo=vercel&logoColor=F8F0F3" alt="Portfolio"></a>
   <a href="https://github.com/gokul1599?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-142B46?style=for-the-badge&logo=github&logoColor=F8F0F3" alt="Projects"></a>
@@ -62,7 +64,9 @@
 <a id="toolkit"></a>
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gkl-section-toolkit-v2.svg" width="100%" alt="04 Toolkit — Tools I reach for to make things"></div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-toolkit.svg" width="100%" alt="Animated technology groups: languages, frontend, AI and data, and engineering tools"></div>
+<div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-toolkit.svg" width="100%" alt="Gokul technology toolkit"></div>
+
+<div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-languages.svg" width="100%" alt="Animated programming languages: Python, Java, JavaScript, TypeScript, SQL, HTML and CSS"></div>
 
 <details>
   <summary><strong>Technology list</strong></summary>
@@ -106,5 +110,5 @@
   <a href="mailto:gokulkarpurapu@gmail.com"><img src="https://img.shields.io/badge/EMAIL-142B46?style=for-the-badge&logo=gmail&logoColor=F8F0F3" alt="Email"></a>
   <a href="https://gokul-labs.vercel.app/assets/resume/resume.html"><img src="https://img.shields.io/badge/RESUME-142B46?style=for-the-badge&logo=readthedocs&logoColor=F8F0F3" alt="Resume"></a>
   <br><br>
-  <sub>GOKUL LABS · INDEPENDENTLY BUILT · ALWAYS ITERATING</sub>
+  <sub>GOKUL · INDEPENDENTLY BUILT · ALWAYS ITERATING</sub>
 </div>
