@@ -11,14 +11,14 @@
 <path d="M26 2H1174" stroke="url(#edge)" stroke-width="3"/>
 <circle cx="930" cy="190" r="220" fill="url(#a)" filter="url(#blur)"/>
 <g transform="translate(930 190)" fill="none">
- <circle r="138" stroke="#64748B" stroke-opacity=".3" stroke-dasharray="3 10"/>
- <ellipse rx="190" ry="76" stroke="#5EEAD4" stroke-opacity=".7" transform="rotate(-28)"/>
- <ellipse rx="190" ry="76" stroke="#A78BFA" stroke-opacity=".65" transform="rotate(48)"/>
+ <circle r="138" stroke="#64748B" stroke-opacity=".3" stroke-dasharray="3 10"><animate attributeName="stroke-dashoffset" values="0;52" dur="18s" repeatCount="indefinite"/></circle>
+ <ellipse rx="190" ry="76" stroke="#5EEAD4" stroke-opacity=".7" stroke-dasharray="22 14" transform="rotate(-28)"><animate attributeName="stroke-dashoffset" values="0;144" dur="12s" repeatCount="indefinite"/></ellipse>
+ <ellipse rx="190" ry="76" stroke="#A78BFA" stroke-opacity=".65" stroke-dasharray="8 18" transform="rotate(48)"><animate attributeName="stroke-dashoffset" values="0;-130" dur="16s" repeatCount="indefinite"/></ellipse>
  <ellipse rx="112" ry="178" stroke="#FDA4AF" stroke-opacity=".38" transform="rotate(68)"/>
  <circle r="48" fill="#0F172A" stroke="url(#edge)" stroke-width="2"/>
- <circle r="27" fill="#172554" stroke="#67E8F9" stroke-opacity=".8"/>
+ <circle r="27" fill="#172554" stroke="#67E8F9" stroke-opacity=".8"><animate attributeName="r" values="24;30;24" dur="3.2s" repeatCount="indefinite"/></circle>
  <path d="M-13 0H13M0-13V13" stroke="#E0F2FE" stroke-width="2" stroke-linecap="round"/>
- <circle cx="184" cy="-32" r="7" fill="#5EEAD4"/><circle cx="-116" cy="-120" r="5" fill="#C4B5FD"/><circle cx="28" cy="176" r="5" fill="#FDA4AF"/>
+ <circle cx="184" cy="-32" r="7" fill="#5EEAD4"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle><circle cx="-116" cy="-120" r="5" fill="#C4B5FD"/><circle cx="28" cy="176" r="5" fill="#FDA4AF"/>
 </g>
 <g font-family="Arial,Helvetica,sans-serif">
  <text x="58" y="72" fill="#5EEAD4" font-size="13" font-weight="700" letter-spacing="4">INDEPENDENT BUILDER / INDIA</text>
