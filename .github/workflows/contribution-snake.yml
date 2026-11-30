@@ -33,7 +33,7 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Make generated SVGs writable
-        run: chmod u+w dist/*.svg
+        run: sudo chown "$(id -u):$(id -g)" dist/*.svg
 
       - name: Reveal Gokul after the snake finishes
         run: python3 scripts/add-snake-signature.py
