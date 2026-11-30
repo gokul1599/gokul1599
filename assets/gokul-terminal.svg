@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-labelledby="title desc">
 <title id="title">Gokul — Live developer terminal profile</title>
 <desc id="desc">A dark animated terminal dashboard showing Gokul's developer identity, skills, current work and links.</desc>
 <defs>
@@ -35,7 +35,13 @@
 </defs>
 <rect x="55" y="107" width="362" height="362" rx="11" fill="none" stroke="url(#edge)" stroke-width="1.5" opacity=".9"/>
 <g clip-path="url(#portraitClip)">
-  <image href="https://github.com/gokul1599.png?size=512" x="60" y="112" width="352" height="352" preserveAspectRatio="xMidYMid slice"/>
+  <!-- Local vector fallback remains visible if a host blocks remote SVG image references. -->
+  <rect x="60" y="112" width="352" height="352" fill="#0B1427"/>
+  <circle cx="236" cy="260" r="116" fill="#111F37" stroke="#22D3EE" stroke-opacity=".22" stroke-width="1.5"/>
+  <circle cx="236" cy="260" r="94" fill="none" stroke="#8B5CF6" stroke-opacity=".35" stroke-width="1" stroke-dasharray="5 9"/>
+  <text x="236" y="286" text-anchor="middle" fill="#DCEBFF" font-family="monospace" font-size="82" font-weight="bold" letter-spacing="-8">GK</text>
+  <text x="236" y="322" text-anchor="middle" fill="#67E8F9" font-family="monospace" font-size="10" letter-spacing="4">GOKUL</text>
+  <image href="https://github.com/gokul1599.png?size=512" xlink:href="https://github.com/gokul1599.png?size=512" x="60" y="112" width="352" height="352" preserveAspectRatio="xMidYMid slice"/>
   <rect x="60" y="112" width="352" height="352" fill="url(#portraitTint)"/>
   <rect x="60" y="-240" width="352" height="120" fill="url(#scanBeam)" opacity=".9"><animate attributeName="y" values="-120;470;-120" dur="5.8s" repeatCount="indefinite"/></rect>
   <path d="M60 150H412M60 426H412" stroke="#67E8F9" stroke-opacity=".13" stroke-width="1"/>
