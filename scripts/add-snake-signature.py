@@ -135,8 +135,8 @@ def make_svg(svg: str, dark: bool) -> str:
     )
     svg = re.sub(r'<g id="snake-writes-gokul">.*?</g>', "", svg, flags=re.S)
 
-    ink = "#E5B5C7" if dark else "#701A3D"
-    head_stroke = "#F8F0F3" if dark else "#FFFFFF"
+    ink = "#C4B5FD" if dark else "#2563EB"
+    head_stroke = "#F1F7FF" if dark else "#FFFFFF"
     route, first_visit = build_route()
     progress, total_distance = cumulative_progress(route)
 
