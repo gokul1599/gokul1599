@@ -92,6 +92,10 @@ I study at **Scaler School of Technology** and pursue a **B.Sc. in Computer Scie
 <a id="activity"></a>
 ## 05 / Open-source activity
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/profile-activity.svg" width="100%" alt="Animated build signal showing learn, build, ship and improve">
+</div>
+
 <p align="center">
   <img width="100%" src="https://streak-stats.demolab.com?user=gokul1599&hide_border=true&background=0B1220&ring=8B5CF6&fire=FB7185&currStreakLabel=67E8F9&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=E2E8F0&dates=64748B" alt="GitHub contribution streak">
 </p>
