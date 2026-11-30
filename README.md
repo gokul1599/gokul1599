@@ -65,7 +65,6 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-toolkit.svg" width="100%" alt="Gokul technology toolkit"></div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-languages.svg" width="100%" alt="Animated programming languages: Python, Java, JavaScript, TypeScript, SQL, HTML and CSS"></div>
 
 <details>
   <summary><strong>Technology list</strong></summary>
