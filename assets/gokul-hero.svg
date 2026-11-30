@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="t d">
-<title id="t">GOKUL LABS — AI Developer and Product Builder</title><desc id="d">An editorial burgundy and rose developer identity with an animated abstract computational instrument. No photograph.</desc>
+<title id="t">GOKUL — AI Developer and Product Builder</title><desc id="d">An editorial burgundy and rose developer identity with an animated abstract computational instrument. No photograph.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111F"/><stop offset=".58" stop-color="#0B1728"/><stop offset="1" stop-color="#10243B"/></linearGradient>
  <radialGradient id="glow"><stop stop-color="#67E8F9" stop-opacity=".25"/><stop offset="1" stop-color="#67E8F9" stop-opacity="0"/></radialGradient>
@@ -24,7 +24,7 @@
 </g>
 <g font-family="Arial,Helvetica,sans-serif">
  <text x="60" y="66" fill="#67E8F9" font-family="monospace" font-size="12" letter-spacing="4" class="in d1">INDEPENDENT BUILDER / INDIA</text>
- <text x="54" y="172" fill="#F1F7FF" font-family="Georgia,serif" font-size="83" letter-spacing="-3" class="in d2">Gokul Labs<tspan fill="#67E8F9">.</tspan></text>
+ <text x="54" y="172" fill="#F1F7FF" font-family="Georgia,serif" font-size="83" letter-spacing="-3" class="in d2">Gokul<tspan fill="#67E8F9">.</tspan></text>
  <path d="M62 195H585" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="523" stroke-dashoffset="523" class="draw"/>
  <text x="62" y="247" fill="#C4B5FD" font-size="25" class="in d3">AI Developer <tspan fill="#2563EB">/</tspan> Product Builder</text>
  <text x="62" y="286" fill="#A9BCD3" font-size="16" class="in d4">Computer Science student building useful software with applied AI.</text>
