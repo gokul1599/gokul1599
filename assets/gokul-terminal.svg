@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-labelledby="title desc">
-<title id="title">Gokul Labs — Live developer terminal profile</title>
+<title id="title">Gokul — Live developer terminal profile</title>
 <desc id="desc">A dark animated terminal dashboard showing Gokul's developer identity, skills, current work and links.</desc>
 <defs>
   <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
@@ -33,7 +33,7 @@
   <text x="236" y="166" font-size="14" letter-spacing="5" opacity=".75">GOKUL / 001</text>
   <text x="236" y="265" font-size="88" font-weight="bold" letter-spacing="-8" filter="url(#glow)">G<tspan fill="#67E8F9">.</tspan></text>
   <path d="M142 288H330" stroke="url(#edge)" stroke-width="2"><animate attributeName="stroke-dasharray" values="0 188;188 0;0 188" dur="7s" repeatCount="indefinite"/></path>
-  <text x="236" y="326" font-size="16" letter-spacing="4" fill="#E2E8F0">GOKUL LABS</text>
+  <text x="236" y="326" font-size="16" letter-spacing="4" fill="#E2E8F0">GOKUL</text>
   <text x="236" y="355" font-size="10" letter-spacing="2" fill="#94A3B8">BUILD  /  LEARN  /  REPEAT</text>
 </g>
 <g fill="#64748B" font-family="monospace" font-size="9">
