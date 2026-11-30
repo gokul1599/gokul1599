@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
-<title id="t">Gokul Labs — AI Developer and Product Builder</title><desc id="d">A bright, clean profile hero with soft cyan, violet and rose gradients and animated orbital geometry.</desc>
+<title id="t">Gokul — AI Developer and Product Builder</title><desc id="d">A bright, clean profile hero with soft cyan, violet and rose gradients and animated orbital geometry.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8FAFF"/><stop offset=".55" stop-color="#F1F3FF"/><stop offset="1" stop-color="#FFF1F5"/></linearGradient>
  <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0891B2"/><stop offset=".48" stop-color="#7C3AED"/><stop offset="1" stop-color="#E11D48"/></linearGradient>
@@ -16,7 +16,7 @@
 </g>
 <g fill="url(#a)"><circle cx="780" cy="125" r="5"><animate attributeName="cy" values="125;110;125" dur="4s" repeatCount="indefinite"/></circle><circle cx="1120" cy="260" r="6"><animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite"/></circle><circle cx="1020" cy="66" r="4"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle></g>
 <path d="M76 83h58" stroke="url(#a)" stroke-width="4" stroke-linecap="round"/>
-<text x="76" y="178" fill="#111827" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="-3">GOKUL LABS</text>
+<text x="76" y="178" fill="#111827" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="-3">GOKUL</text>
 <text x="80" y="226" fill="url(#a)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="3">AI DEVELOPER  /  PRODUCT BUILDER</text>
 <text x="80" y="278" fill="#475569" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20">Building intelligent products and thoughtful digital experiences.</text>
 <g transform="translate(80 320)"><rect width="270" height="44" rx="22" fill="#FFFFFF" stroke="url(#a)" stroke-opacity=".7"/><text x="135" y="28" text-anchor="middle" fill="#1E293B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">BUILD  ✦  LEARN  ✦  REPEAT</text></g>
