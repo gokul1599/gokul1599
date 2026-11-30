@@ -3,7 +3,6 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-terminal.svg" width="100%" alt="Gokul — animated terminal profile">
   <br><br>
-  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-square-profile.svg" width="260" alt="Gokul animated square profile portrait">
   <br><br>
   <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-142B46?style=for-the-badge&logo=vercel&logoColor=F8F0F3" alt="Portfolio"></a>
   <a href="https://github.com/gokul1599?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-142B46?style=for-the-badge&logo=github&logoColor=F8F0F3" alt="Projects"></a>
