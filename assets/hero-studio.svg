@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">GOKUL LABS — AI developer and product builder</title>
+<desc id="desc">A premium dark editorial profile hero with a luminous orbital AI core, identity, focus areas and links prompt.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B14"/><stop offset=".55" stop-color="#10172A"/><stop offset="1" stop-color="#101E2B"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5EEAD4"/><stop offset=".48" stop-color="#818CF8"/><stop offset="1" stop-color="#F9A8D4"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#6366F1" stop-opacity=".38"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#94A3B8" stroke-opacity=".075"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+</defs>
+<rect width="1200" height="430" rx="26" fill="url(#bg)"/><rect width="1200" height="430" rx="26" fill="url(#grid)"/>
+<path d="M26 2H1174" stroke="url(#accent)" stroke-width="3"/>
+<circle cx="920" cy="210" r="235" fill="url(#halo)" filter="url(#blur)"/>
+<g transform="translate(920 205)" fill="none">
+ <circle r="146" stroke="#64748B" stroke-opacity=".28" stroke-dasharray="3 10"/>
+ <ellipse rx="205" ry="83" stroke="#5EEAD4" stroke-opacity=".62" transform="rotate(-28)"/>
+ <ellipse rx="205" ry="83" stroke="#A78BFA" stroke-opacity=".55" transform="rotate(42)"/>
+ <ellipse rx="116" ry="116" stroke="#CBD5E1" stroke-opacity=".22" stroke-dasharray="2 8"/>
+ <path d="M-220 0H220M0-220V220" stroke="#94A3B8" stroke-opacity=".18" stroke-dasharray="2 9"/>
+ <circle cx="-169" cy="-85" r="6" fill="#5EEAD4" stroke="none"/><circle cx="179" cy="67" r="6" fill="#F9A8D4" stroke="none"/><circle cx="40" cy="-202" r="5" fill="#A78BFA" stroke="none"/>
+ <circle r="52" fill="#111C33" stroke="url(#accent)" stroke-width="2"/>
+ <circle r="36" fill="#172541" stroke="#CBD5E1" stroke-opacity=".18"/>
+ <path d="M-18 20L0-22 18 20M-11 5H11" stroke="#E0F2FE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="64" y="68" fill="#5EEAD4" font-size="12" font-weight="700" letter-spacing="4">G / 001  ·  INDEPENDENT BUILDER  ·  INDIA</text>
+ <text x="60" y="166" fill="#F8FAFC" font-size="78" font-weight="800" letter-spacing="-3">GOKUL</text>
+ <text x="60" y="242" fill="#A5B4FC" font-size="78" font-weight="800" letter-spacing="-3">LABS<span fill="#F8FAFC">.</span></text>
+ <text x="66" y="286" fill="#E2E8F0" font-size="20" font-weight="600">AI Developer  /  Product Builder  /  CS Student</text>
+ <text x="66" y="326" fill="#94A3B8" font-size="16">Building thoughtful software for real-world problems.</text>
+ <text x="66" y="351" fill="#94A3B8" font-size="16">Exploring applied AI, intelligent systems and product engineering.</text>
+ <rect x="66" y="378" width="220" height="32" rx="16" fill="#102A34" stroke="#2DD4BF" stroke-opacity=".65"/>
+ <circle cx="84" cy="394" r="4" fill="#5EEAD4"/><text x="100" y="399" fill="#CCFBF1" font-size="11" font-weight="700" letter-spacing="1.4">BUILD → LEARN → REPEAT</text>
+ <text x="1138" y="397" text-anchor="end" fill="#64748B" font-size="11" letter-spacing="2">SYSTEMS / IDEAS / IMPACT</text>
+</g>
+</svg>
