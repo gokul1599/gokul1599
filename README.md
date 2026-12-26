@@ -45,6 +45,7 @@
 | PROJECT | WHAT IT EXPLORES | LINKS |
 |:--|:--|:--|
 | **ACREVIA** | Agricultural intelligence for Telangana: satellite observations, crop insights, weather risk, multilingual knowledge and offline-first workflows. | [GitHub ↗](https://github.com/gokul1599/ACREVIA) |
+| **LaunchLens** | Open-source website quality intelligence platform and hosted GitHub Action. Audits performance, accessibility, SEO, broken links, mobile responsiveness and security configuration, with actionable findings and JSON/HTML/PDF reports. | [Live ↗](https://launchlens-web.vercel.app) · [GitHub ↗](https://github.com/gokul1599/launchlens) · [Marketplace ↗](https://github.com/marketplace/actions/launchlens-hosted-website-quality-scan) |
 | **AheadGuard AI** | AI-assisted exploration of safer online decisions and suspicious-destination risk signals. | [GitHub ↗](https://github.com/gokul1599/AheadGuard-Ai) |
 | **VALTORA** | AI startup co-founder experience for shaping ideas, product direction and MVP plans. | [Live ↗](https://valtora-swart.vercel.app) · [GitHub ↗](https://github.com/gokul1599/valtora) |
 | **Climate Twin** | Climate digital-twin experiment with geospatial data and interactive visualisation. | [GitHub ↗](https://github.com/gokul1599/devforge_climate_twin) |
