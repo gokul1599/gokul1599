@@ -84,7 +84,9 @@
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-activity.svg" width="100%" alt="Animated build log: Learn, Build, Ship, Improve"></div>
 
 <p align="center">
-  <a href="https://github.com/gokul1599"><img width="70%" src="https://github-readme-stats.vercel.app/api?username=gokul1599&show_icons=true&hide_border=true&bg_color=07111F&title_color=C4B5FD&icon_color=67E8F9&text_color=A9BCD3&rank_icon=github&include_all_commits=true" alt="GitHub statistics"></a>
+  <a href="https://github.com/gokul1599">
+    <img width="70%" src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/github-stats.svg" alt="GitHub statistics for Gokul">
+  </a>
 </p>
 
 <div align="center">
