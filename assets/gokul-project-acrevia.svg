@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="178" viewBox="0 0 600 178" role="img" aria-labelledby="title desc">
+<title id="title">ACREVIA — Gokul Labs project</title><desc id="desc">Multilingual field intelligence for smallholder farmers.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B2926"/><stop offset="1" stop-color="#0A1220"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5EEAD4"/><stop offset="1" stop-color="#5EEAD4" stop-opacity=".1"/></linearGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#CBD5E1" stroke-opacity=".045" fill="none"/></pattern>
+</defs>
+<rect width="600" height="178" rx="15" fill="url(#bg)" stroke="#5EEAD4" stroke-opacity=".48"/>
+<rect width="600" height="178" rx="15" fill="url(#grid)"/>
+<rect x="1" y="1" width="598" height="4" rx="2" fill="url(#accent)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="27" y="34" fill="#5EEAD4" font-family="monospace" font-size="9.5" font-weight="700" letter-spacing="2">03 / AGRICULTURAL AI</text>
+  <text x="27" y="82" fill="#F8FAFC" font-size="31" font-weight="700" letter-spacing="-.7">ACREVIA</text>
+  <text x="28" y="111" fill="#CBD5E1" font-size="13.5">Multilingual field intelligence for smallholder farmers.</text>
+  <text x="28" y="151" fill="#5EEAD4" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1.2">PYTHON · FASTAPI · VISION · GEOSPATIAL</text>
+</g>
+<circle cx="535" cy="88" r="61" fill="#5EEAD4" opacity=".055"/>
+<circle cx="535" cy="88" r="53" stroke="#5EEAD4" stroke-opacity=".25" stroke-dasharray="2 8" fill="none"/>
+<g transform="translate(486 33)" fill="none" stroke="#5EEAD4" stroke-width="2">
+    <path d="M0 60C10 35 25 25 48 25C70 25 86 12 101 0M0 82C18 53 35 48 55 48C74 48 91 37 108 20M12 99C31 76 47 72 66 72C84 72 99 62 112 48"/>
+    <path d="M58 80C45 61 47 42 63 28C78 42 80 61 58 80Z" fill="#123A35"/><path d="M58 79V46M58 57L48 47M58 62L68 51" stroke="#99F6E4" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="91" cy="14" r="5" fill="#5EEAD4"/><circle cx="12" cy="60" r="4" fill="#5EEAD4"/>
+  </g>
+<text x="573" y="160" text-anchor="end" fill="#718096" font-family="monospace" font-size="8" letter-spacing="1">G / LABS</text>
+</svg>
