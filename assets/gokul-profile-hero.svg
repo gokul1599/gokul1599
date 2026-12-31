@@ -21,7 +21,7 @@
   <text x="62" y="257" fill="#A7B7CA" font-size="16">I turn real-world problems into thoughtful, useful software.</text>
   <text x="62" y="282" fill="#A7B7CA" font-size="16">Applied AI, full-stack systems, and products built to ship.</text>
   <g transform="translate(62 316)" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.5">
-    <rect width="142" height=" thirty" rx="7" fill="#102D35" stroke="#2DD4BF" stroke-opacity=".55"/>
+    <rect width="142" height="30" rx="7" fill="#102D35" stroke="#2DD4BF" stroke-opacity=".55"/>
     <text x="71" y="19" text-anchor="middle" fill="#99F6E4">APPLIED AI</text>
     <rect x="153" width="194" height="30" rx="7" fill="#1C1B3A" stroke="#A78BFA" stroke-opacity=".55"/>
     <text x="250" y="19" text-anchor="middle" fill="#DDD6FE">FULL-STACK</text>
