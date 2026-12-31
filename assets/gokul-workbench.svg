@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230"><title>Current workbench</title><rect width="1200" height="230" rx="18" fill="#07111F" stroke="#142B46"/><text x="30" y="36" fill="#67E8F9" font-family="monospace" font-size="11" letter-spacing="2">NOW IN THE LAB / CURRENT FOCUS</text><g transform="translate(28 57)"><rect width="356" height="140" rx="12" fill="#0B1728" stroke="#2563EB"/><path d="M0 2H356" stroke="#67E8F9" stroke-width="2" stroke-dasharray="60 296"><animate attributeName="stroke-dashoffset" values="0;-356" dur="6s" repeatCount="indefinite"/></path><text x="18" y="30" fill="#67E8F9" font-family="monospace" font-size="10">01 / BUILDING</text><text x="18" y="70" fill="#F1F7FF" font-family="Georgia,serif" font-size="26">ACREVIA</text><text x="18" y="98" fill="#A9BCD3" font-family="Arial" font-size="13">Agricultural intelligence</text><text x="18" y="120" fill="#8AA4C2" font-family="Arial" font-size="12">Satellite · ML · RAG · Offline-first</text><circle cx="332" cy="27" r="4" fill="#C4B5FD"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle></g><g transform="translate(422 57)"><rect width="356" height="140" rx="12" fill="#0B1728" stroke="#2563EB"/><path d="M0 2H356" stroke="#67E8F9" stroke-width="2" stroke-dasharray="60 296"><animate attributeName="stroke-dashoffset" values="0;-356" dur="7s" repeatCount="indefinite"/></path><text x="18" y="30" fill="#67E8F9" font-family="monospace" font-size="10">02 / EXPLORING</text><text x="18" y="70" fill="#F1F7FF" font-family="Georgia,serif" font-size="26">Applied AI</text><text x="18" y="98" fill="#A9BCD3" font-family="Arial" font-size="13">Multimodal systems · RAG</text><text x="18" y="120" fill="#8AA4C2" font-family="Arial" font-size="12">Research · Experiment · Evaluate</text><circle cx="332" cy="27" r="4" fill="#C4B5FD"><animate attributeName="opacity" values=".2;1;.2" dur="3.5s" repeatCount="indefinite"/></circle></g><g transform="translate(816 57)"><rect width="356" height="140" rx="12" fill="#0B1728" stroke="#2563EB"/><path d="M0 2H356" stroke="#67E8F9" stroke-width="2" stroke-dasharray="60 296"><animate attributeName="stroke-dashoffset" values="0;-356" dur="8s" repeatCount="indefinite"/></path><text x="18" y="30" fill="#67E8F9" font-family="monospace" font-size="10">03 / CRAFTING</text><text x="18" y="70" fill="#F1F7FF" font-family="Georgia,serif" font-size="26">Product experiences</text><text x="18" y="98" fill="#A9BCD3" font-family="Arial" font-size="13">Interfaces · Interactions · Systems</text><text x="18" y="120" fill="#8AA4C2" font-family="Arial" font-size="12">Design with the user in mind</text><circle cx="332" cy="27" r="4" fill="#C4B5FD"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-labelledby="title desc">
+<title id="title">Current workbench</title>
+<desc id="desc">Current focus at Gokul Labs: Pathway repository intelligence, LaunchLens website quality intelligence, and ACREVIA agricultural intelligence.</desc>
+<defs>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+</defs>
+<rect width="1200" height="230" rx="18" fill="#07111F" stroke="#142B46"/>
+<path d="M18 2H1182" stroke="url(#edge)" stroke-width="2"/>
+<text x="30" y="36" fill="#67E8F9" font-family="monospace" font-size="11" letter-spacing="2">THE WORKBENCH / CURRENT FOCUS</text>
+<g font-family="Arial,sans-serif">
+  <g transform="translate(28 57)">
+    <rect width="356" height="140" rx="12" fill="#0B1728" stroke="#22D3EE" stroke-opacity=".7"/>
+    <text x="18" y="28" fill="#67E8F9" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.5">01 / SHIPPING</text>
+    <text x="18" y="65" fill="#F1F7FF" font-family="Georgia,serif" font-size="27">Pathway</text>
+    <text x="18" y="93" fill="#A9BCD3" font-size="13">Repository intelligence</text>
+    <text x="18" y="117" fill="#8AA4C2" font-size="11">TypeScript · CLI · GitHub Action</text>
+    <circle cx="330" cy="26" r="4" fill="#67E8F9"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(422 57)">
+    <rect width="356" height="140" rx="12" fill="#0B1728" stroke="#A78BFA" stroke-opacity=".7"/>
+    <text x="18" y="28" fill="#C4B5FD" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.5">02 / ENGINEERING</text>
+    <text x="18" y="65" fill="#F1F7FF" font-family="Georgia,serif" font-size="27">LaunchLens</text>
+    <text x="18" y="93" fill="#A9BCD3" font-size="13">Website quality intelligence</text>
+    <text x="18" y="117" fill="#8AA4C2" font-size="11">Performance · Accessibility · SEO</text>
+    <circle cx="330" cy="26" r="4" fill="#C4B5FD"><animate attributeName="opacity" values=".25;1;.25" dur="3.2s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(816 57)">
+    <rect width="356" height="140" rx="12" fill="#0B1728" stroke="#34D399" stroke-opacity=".7"/>
+    <text x="18" y="28" fill="#6EE7B7" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.5">03 / RESEARCH &amp; BUILD</text>
+    <text x="18" y="65" fill="#F1F7FF" font-family="Georgia,serif" font-size="27">ACREVIA</text>
+    <text x="18" y="93" fill="#A9BCD3" font-size="13">Agricultural intelligence</text>
+    <text x="18" y="117" fill="#8AA4C2" font-size="11">Computer vision · Geo · RAG</text>
+    <circle cx="330" cy="26" r="4" fill="#6EE7B7"><animate attributeName="opacity" values=".25;1;.25" dur="3.6s" repeatCount="indefinite"/></circle>
+  </g>
+</g>
+</svg>
