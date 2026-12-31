@@ -126,8 +126,6 @@ I'm a Computer Science student at **Scaler School of Technology** and **BITS Pil
 
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-activity.svg" width="100%" alt="Build log: Learn, Build, Ship, Improve"></div>
 
-<div align="center"><img src="./assets/activity-ribbon.svg" width="100%" alt="Learn, Build, Ship, Improve — engineering activity cycle"></div>
-
 <p align="center">
   <a href="https://github.com/gokul1599">
     <img width="70%" src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/github-stats.svg" alt="GitHub statistics for Gokul">
