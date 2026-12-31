@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="116" viewBox="0 0 1200 116" role="img" aria-labelledby="t d">
+<title id="t">Connect with Gokul Labs</title>
+<desc id="d">A coordinated contact panel inviting collaboration, ideas, and thoughtful engineering conversations.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0B1422"/><stop offset=".55" stop-color="#17152F"/><stop offset="1" stop-color="#102927"/></linearGradient><linearGradient id="edge"><stop stop-color="#5EEAD4"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#FDA4AF"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="114" rx="14" fill="url(#bg)" stroke="#334155"/><path d="M1 2H1199" stroke="url(#edge)" stroke-width="2"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="28" y="31" fill="#5EEAD4" font-family="monospace" font-size="9" font-weight="700" letter-spacing="2.5">06 / CONNECT</text>
+ <text x="27" y="75" fill="#F8FAFC" font-size="27" font-weight="700">Good ideas get better when we build together.</text>
+ <text x="28" y="98" fill="#94A3B8" font-family="monospace" font-size="9" letter-spacing="1.7">COLLABORATION  /  PRODUCT THINKING  /  ENGINEERING</text>
+</g>
+<g transform="translate(1116 58)" fill="none" stroke="#5EEAD4"><circle r="37" stroke-opacity=".6" stroke-dasharray="5 8"><animate attributeName="stroke-dashoffset" values="0;52" dur="12s" repeatCount="indefinite"/></circle><circle r="22" stroke="#A78BFA" stroke-opacity=".7"/><path d="M-10 0H10M0-10V10" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round"/></g>
+</svg>
