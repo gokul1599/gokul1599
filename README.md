@@ -1,11 +1,11 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/hero-premium.svg" width="100%" alt="Gokul Labs — AI Developer and Product Builder" />
+  <img src="./assets/gokul-profile-hero.svg" width="100%" alt="Gokul Labs — AI Developer and Product Builder" />
 
   <p>
     <a href="https://gokul-labs.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-102033?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://github.com/gokul1599?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-102033?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
     <a href="https://www.linkedin.com/in/gokul-karpurapu-8b234141b/"><img src="https://img.shields.io/badge/LINKEDIN-102033?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://gokul-labs.vercel.app/assets/resume/resume.html"><img src="https://img.shields.io/badge/RESUME-102033?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Résumé" /></a>
     <a href="mailto:gokulkarpurapu@gmail.com"><img src="https://img.shields.io/badge/CONTACT-102033?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 
@@ -14,132 +14,117 @@
     <a href="https://github.com/gokul1599/launchlens/releases/latest"><img src="https://img.shields.io/github/v/release/gokul1599/launchlens?label=LAUNCHLENS&color=6D50A8" alt="Latest LaunchLens release" /></a>
   </p>
 
-  <p><strong>APPLIED AI · FULL-STACK ENGINEERING · DEVELOPER TOOLS</strong></p>
+  <p><strong>APPLIED AI &nbsp;·&nbsp; FULL-STACK ENGINEERING &nbsp;·&nbsp; DEVELOPER TOOLS</strong></p>
   <p><em>Build → Learn → Repeat.</em></p>
 
 </div>
 
 ---
 
-## About
+## The builder
 
-I'm **Gokul**, a Computer Science student at **Scaler School of Technology** and **BITS Pilani**. I enjoy taking real problems from an initial idea to useful software: understanding the problem, designing the system, building the product, testing it, and improving it.
+I'm **Gokul**, a Computer Science student at **Scaler School of Technology** and **BITS Pilani**. I enjoy taking real problems from an early idea to useful software: understanding the user, designing the system, building the product, testing it, and improving what ships.
 
-My work sits at the intersection of **applied AI, full-stack development, and product engineering**. I build developer tools and AI-powered products, and I care about making the engineering behind them understandable, testable, and useful.
+My work brings together **applied AI, full-stack engineering, and product thinking**. I’m especially interested in developer tools, AI-powered workflows, and systems that make complex information easier to act on.
 
-- **What I enjoy:** turning ambiguous problems into working products.
-- **What I value:** clear engineering, evidence over assumptions, and thoughtful user experience.
-- **How I work:** Build → Learn → Repeat.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>01 / BUILD</strong><br/>
+      Turn ambiguous problems into clear product requirements and working systems.
+    </td>
+    <td width="33%" valign="top">
+      <strong>02 / LEARN</strong><br/>
+      Understand the engineering underneath the interface; test assumptions with evidence.
+    </td>
+    <td width="33%" valign="top">
+      <strong>03 / IMPROVE</strong><br/>
+      Ship in small steps, document decisions, and make the next iteration better.
+    </td>
+  </tr>
+</table>
 
-## Current focus
+<img src="./assets/gokul-section-now.svg" width="100%" alt="Current focus — a few things on the workbench" />
 
-| Project | What I'm working on |
-| --- | --- |
-| **[Pathway](https://github.com/gokul1599/pathway)** | An open-source repository intelligence tool with a TypeScript scanning core, CLI, dashboard, and GitHub Action. |
-| **[LaunchLens](https://github.com/gokul1599/launchlens)** | Website-quality intelligence that turns performance, accessibility, SEO, and security signals into actionable reports. |
-| **[ACREVIA](https://github.com/gokul1599/ACREVIA)** | Agricultural intelligence for smallholder farmers, exploring crop vision, climate and geospatial signals, and multilingual decision support. |
+| PATHWAY | LAUNCHLENS | ACREVIA |
+|:--|:--|:--|
+| Shipping repository intelligence through a TypeScript core, CLI, dashboard, and GitHub Action. | Building evidence-backed website audits, report exports, and a reusable GitHub Action. | Developing agricultural decision support with crop vision, weather risk, geospatial signals, and multilingual knowledge. |
 
-## Selected work
+---
 
-### [Pathway — Repository Intelligence](https://github.com/gokul1599/pathway)
+<img src="./assets/gokul-section-work.svg" width="100%" alt="Selected work — products, tools and experiments" />
 
-Understand an unfamiliar codebase faster. Pathway statically inspects repository structure, languages, frameworks, dependencies, documentation, and setup signals, then produces an explainable onboarding roadmap and readiness report.
-
-- **Engineering:** TypeScript scanning core, local/remote CLI, Next.js dashboard, standalone GitHub Action.
-- **Design principle:** read-only analysis; it does not execute code from the repository being inspected.
-- **Links:** [Source](https://github.com/gokul1599/pathway) · [GitHub Action](https://github.com/gokul1599/pathway-action) · [Marketplace](https://github.com/marketplace/actions/pathway-repository-intelligence) · [Latest release](https://github.com/gokul1599/pathway-action/releases/latest)
-
-### [LaunchLens — Website Quality Intelligence](https://github.com/gokul1599/launchlens)
-
-Scan a website and turn technical signals into practical fixes. LaunchLens covers performance, accessibility, SEO, broken links, mobile behaviour, and security configuration, with evidence-backed findings and report exports.
-
-- **Engineering:** Next.js platform, isolated scanning worker, reusable GitHub Action, JSON/HTML/PDF reports.
-- **Live:** [launchlens-web.vercel.app](https://launchlens-web.vercel.app)
-- **Links:** [Source](https://github.com/gokul1599/launchlens) · [GitHub Marketplace](https://github.com/marketplace/actions/launchlens-hosted-website-quality-scan) · [Latest release](https://github.com/gokul1599/launchlens/releases/latest)
-
-### [ACREVIA — Agricultural Intelligence](https://github.com/gokul1599/ACREVIA)
-
-A Telangana-first agricultural intelligence project for smallholder farmers. It brings together crop computer vision, weather-risk modelling, geospatial signals, multilingual retrieval, and expert-supported workflows.
-
-- **Focus:** practical decision support, provenance, and human review.
-- **Languages:** Telugu, English, and Hindi.
-- **Links:** [Source](https://github.com/gokul1599/ACREVIA) · [Project preview](https://frontend-gokul1599.vercel.app)
-
-### [AheadGuard AI — Pre-Action Digital Safety](https://github.com/gokul1599/AheadGuard-Ai)
-
-A digital safety project that investigates unfamiliar destinations before a user acts. It combines isolated, read-only browser inspection, observable evidence, deterministic risk policies, action previews, and an evidence ledger.
-
-- **Live:** [aheadguard-ai.vercel.app](https://aheadguard-ai.vercel.app)
-- **Source:** [GitHub repository](https://github.com/gokul1599/AheadGuard-Ai)
-
-### [MonsoonVerse — Indian Monsoon Digital Twin](https://github.com/gokul1599/climate)
-
-A research-oriented machine-learning project for reproducible Indian monsoon forecasting and controlled scenario simulation, with an emphasis on scientific evaluation and offline inference.
-
-- **Model:** [Climate model repository](https://github.com/gokul1599/climate)
-- **Dashboard prototype:** [DevForge Climate Twin](https://github.com/gokul1599/devforge_climate_twin)
-
-### [VALTORA — AI Venture Builder](https://github.com/gokul1599/valtora)
-
-An AI-powered workspace designed to help founders move from an early idea toward structured venture research, customer understanding, MVP planning, technical architecture, and launch preparation.
-
-- **Live:** [valtora-swart.vercel.app](https://valtora-swart.vercel.app)
-- **Source:** [GitHub repository](https://github.com/gokul1599/valtora)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/pathway"><img src="./assets/gokul-project-pathway.svg" width="100%" alt="Pathway — repository intelligence for developer onboarding" /></a>
+      <strong><a href="https://github.com/gokul1599/pathway">Pathway</a></strong> — Understand an unfamiliar codebase faster. Static repository analysis turns structure, dependencies, documentation, and setup signals into an explainable onboarding roadmap.
+      <br/><sub><a href="https://github.com/gokul1599/pathway">Source</a> · <a href="https://github.com/gokul1599/pathway-action">GitHub Action</a> · <a href="https://github.com/marketplace/actions/pathway-repository-intelligence">Marketplace</a> · <a href="https://github.com/gokul1599/pathway-action/releases/latest">v0.1.4</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/launchlens"><img src="./assets/gokul-project-launchlens.svg" width="100%" alt="LaunchLens — website quality intelligence" /></a>
+      <strong><a href="https://github.com/gokul1599/launchlens">LaunchLens</a></strong> — Turn website signals across performance, accessibility, SEO, mobile behaviour, links, and security into practical fixes and reports.
+      <br/><sub><a href="https://github.com/gokul1599/launchlens">Source</a> · <a href="https://launchlens-web.vercel.app">Live demo</a> · <a href="https://github.com/marketplace/actions/launchlens-hosted-website-quality-scan">Marketplace</a> · <a href="https://github.com/gokul1599/launchlens/releases/latest">v1.1.2</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/ACREVIA"><img src="./assets/gokul-project-acrevia.svg" width="100%" alt="ACREVIA — agricultural intelligence" /></a>
+      <strong><a href="https://github.com/gokul1599/ACREVIA">ACREVIA</a></strong> — A Telangana-first agricultural intelligence project combining crop computer vision, weather-risk modelling, geospatial signals, multimodal retrieval, and expert-supported workflows.
+      <br/><sub><a href="https://github.com/gokul1599/ACREVIA">Source</a> · <a href="https://frontend-gokul1599.vercel.app">Project preview</a> · Telugu / English / Hindi</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/AheadGuard-Ai"><img src="./assets/gokul-project-aheadguard.svg" width="100%" alt="AheadGuard AI — pre-action digital safety" /></a>
+      <strong><a href="https://github.com/gokul1599/AheadGuard-Ai">AheadGuard AI</a></strong> — Investigate unfamiliar destinations with isolated, read-only browser inspection, observable evidence, deterministic risk policies, and action previews.
+      <br/><sub><a href="https://github.com/gokul1599/AheadGuard-Ai">Source</a> · <a href="https://aheadguard-ai.vercel.app">Live demo</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/climate"><img src="./assets/gokul-project-monsoonverse.svg" width="100%" alt="MonsoonVerse — Indian monsoon forecasting and simulation" /></a>
+      <strong><a href="https://github.com/gokul1599/climate">MonsoonVerse</a></strong> — A reproducible Indian monsoon digital-twin project exploring machine-learning forecasts, controlled physical scenarios, scientific evaluation, and offline inference.
+      <br/><sub><a href="https://github.com/gokul1599/climate">Climate model</a> · <a href="https://github.com/gokul1599/devforge_climate_twin">Dashboard prototype</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/valtora"><img src="./assets/gokul-project-valtora.svg" width="100%" alt="VALTORA — AI venture builder" /></a>
+      <strong><a href="https://github.com/gokul1599/valtora">VALTORA</a></strong> — An AI-powered venture workspace that helps turn an early startup idea into structured research, customer understanding, MVP planning, and launch preparation.
+      <br/><sub><a href="https://github.com/gokul1599/valtora">Source</a> · <a href="https://valtora-swart.vercel.app">Live demo</a></sub>
+    </td>
+  </tr>
+</table>
 
 <details>
   <summary><strong>More products and experiments</strong></summary>
 
-  - **[DevYatra / Templeora](https://github.com/gokul1599/DEVYATRA)** — A temple and pilgrimage discovery experience with destination information and map-based exploration. [Live preview](https://templeora.vercel.app)
-  - **[TELUGUVA](https://github.com/gokul1599/teluguva)** — An English-to-Telugu understanding assistant with translation, word explanations, document support, and audio. [Live preview](https://teluguva.vercel.app)
-  - **[LifeHub](https://github.com/gokul1599/lifehub)** — A personal productivity workspace for everyday planning and routines. [Live preview](https://lifehub-sage.vercel.app)
-  - **[Gokul Labs](https://github.com/gokul1599/Gokul_portfolio)** — My portfolio and collection of product case studies. [Visit portfolio](https://gokul-labs.vercel.app)
+  - **[DevYatra / Templeora](https://github.com/gokul1599/DEVYATRA)** — Temple and pilgrimage discovery with destination information and map-based exploration. [Live preview](https://templeora.vercel.app)
+  - **[TELUGUVA](https://github.com/gokul1599/teluguva)** — English-to-Telugu understanding assistant with translation, word explanations, document support, and audio. [Live preview](https://teluguva.vercel.app)
+  - **[LifeHub](https://github.com/gokul1599/lifehub)** — Personal productivity workspace for everyday planning and routines. [Live preview](https://lifehub-sage.vercel.app)
+  - **[Gokul Labs Portfolio](https://github.com/gokul1599/Gokul_portfolio)** — Portfolio and product case studies. [Visit portfolio](https://gokul-labs.vercel.app)
 
 </details>
 
-## Toolkit
+<img src="./assets/gokul-section-stack.svg" width="100%" alt="Toolkit — tools used to turn ideas into systems" />
 
-**Languages**  
-TypeScript · JavaScript · Python · Java · SQL · HTML · CSS
-
-**Frontend & product**  
-React · Next.js · Vite · Tailwind CSS · Three.js · Motion
-
-**Backend & data**  
-Node.js · FastAPI · PostgreSQL · SQLite · Prisma · Drizzle · Appwrite
-
-**Applied AI & engineering**  
-PyTorch · Computer Vision · RAG · Embeddings · Git · GitHub Actions · Docker · Playwright · Lighthouse
+| AREA | TOOLS & TECHNOLOGIES |
+|:--|:--|
+| **Languages** | TypeScript · JavaScript · Python · Java · SQL · HTML · CSS |
+| **Frontend & product** | React · Next.js · Vite · Tailwind CSS · Three.js · Motion |
+| **Backend & data** | Node.js · FastAPI · PostgreSQL · SQLite · Prisma · Drizzle · Appwrite |
+| **AI & machine learning** | PyTorch · Computer Vision · Retrieval-Augmented Generation · Embeddings |
+| **Quality & delivery** | Git · GitHub Actions · Docker · Playwright · Lighthouse · Vercel |
 
 <sub>These are technologies I've worked with across projects; depth of experience varies by area.</sub>
 
-## GitHub activity
+---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/profile-activity.svg" width="100%" alt="Build signal: learn, build, ship, improve" />
-  <br />
-  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/github-stats.svg" width="92%" alt="GitHub statistics" />
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gokul1599/gokul1599/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gokul1599/gokul1599/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution graph" />
-  </picture>
-</div>
-
-## Let's connect
-
-I'm interested in good problems, thoughtful products, and opportunities to learn through building.
-
-<div align="center">
-  <a href="https://gokul-labs.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/gokul-karpurapu-8b234141b/">LinkedIn</a> ·
-  <a href="https://x.com/gokul_k_12">X</a> ·
-  <a href="https://www.instagram.com/buildweb.lab/">Instagram</a> ·
-  <a href="mailto:gokulkarpurapu@gmail.com">Email</a> ·
-  <a href="https://gokul-labs.vercel.app/assets/resume/resume.html">Résumé</a>
-</div>
-
-<div align="center">
-  <br />
-  <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-footer.svg" width="100%" alt="Gokul Labs — Build, Learn, Repeat" />
+  <img src="./assets/gokul-profile-footer.svg" width="100%" alt="Gokul Labs — Have a good problem? Let's build." />
+  <p>
+    <a href="https://gokul-labs.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/gokul-karpurapu-8b234141b/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://x.com/gokul_k_12">X</a> &nbsp;·&nbsp;
+    <a href="https://www.instagram.com/buildweb.lab/">Instagram</a> &nbsp;·&nbsp;
+    <a href="mailto:gokulkarpurapu@gmail.com">Email</a>
+  </p>
+  <sub>GOKUL LABS &nbsp; / &nbsp; BUILD → LEARN → REPEAT</sub>
 </div>
