@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="178" viewBox="0 0 600 178" role="img" aria-labelledby="title desc">
+<title id="title">VALTORA — Gokul Labs project card</title><desc id="desc">Turn an early startup idea into a structured venture plan.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#21131F"/><stop offset="1" stop-color="#0B101B"/></linearGradient><linearGradient id="edge"><stop stop-color="#FDA4AF"/><stop offset="1" stop-color="#FDA4AF" stop-opacity=".18"/></linearGradient><radialGradient id="glow"><stop stop-color="#FDA4AF" stop-opacity=".16"/><stop offset="1" stop-color="#FDA4AF" stop-opacity="0"/></radialGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#94A3B8" stroke-opacity=".045"/></pattern></defs>
+<rect x="1" y="1" width="598" height="176" rx="14" fill="url(#bg)" stroke="#FDA4AF" stroke-opacity=".5"/><rect x="1" y="1" width="598" height="176" rx="14" fill="url(#grid)"/><path d="M15 2H585" stroke="url(#edge)" stroke-width="3" stroke-linecap="round"/><circle cx="536" cy="88" r="70" fill="url(#glow)"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="27" y="34" fill="#FDA4AF" font-family="monospace" font-size="9.5" font-weight="700" letter-spacing="2.1">06 / AI PRODUCT</text><text x="27" y="82" fill="#F8FAFC" font-size="30" font-weight="700" letter-spacing="-.8">VALTORA</text><text x="28" y="110" fill="#D3DCE8" font-size="13.2">Turn an early startup idea into a structured venture plan.</text><text x="28" y="151" fill="#FDA4AF" font-family="monospace" font-size="8.3" font-weight="700" letter-spacing="1">AI WORKFLOWS · FULL-STACK · PRODUCT DESIGN</text></g>
+<g><g transform="translate(495 32)" fill="none" stroke="#FDA4AF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 95H112M10 82L39 58L58 67L96 22"/>
+    <path d="M80 22H96V38"/>
+    <circle cx="10" cy="82" r="5" fill="#3A1B2B"/><circle cx="39" cy="58" r="5" fill="#3A1B2B"/><circle cx="58" cy="67" r="5" fill="#3A1B2B"/><circle cx="96" cy="22" r="6" fill="#3A1B2B"/>
+    <path d="M22 1L25 12L36 15L25 18L22 29L19 18L8 15L19 12Z" fill="#FDA4AF" stroke="none"/>
+  </g></g><text x="574" y="164" text-anchor="end" fill="#8290A4" font-family="monospace" font-size="7.5" letter-spacing="1.3">G / LABS</text></svg>
