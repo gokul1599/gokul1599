@@ -1,1 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600"><title>Selected Gokul projects</title><rect width="1200" height="600" rx="18" fill="#07111F" stroke="#142B46"/><text x="34" y="48" fill="#67E8F9" font-family="monospace" font-size="11" letter-spacing="3">A FEW THINGS I'VE BEEN BUILDING</text><text x="34" y="91" fill="#F1F7FF" font-family="Georgia,serif" font-size="34">Ideas made tangible.</text><g transform="translate(28 125)"><rect width="556" height="140" rx="12" fill="#0B1728" stroke="#2563EB"/><path d="M0 2H556" stroke="#67E8F9" stroke-width="2" stroke-dasharray="60 496"><animate attributeName="stroke-dashoffset" values="0;-556" dur="7s" repeatCount="indefinite"/></path><text x="18" y="30" fill="#67E8F9" font-family="monospace" font-size="10">01 / AGRICULTURAL INTELLIGENCE</text><text x="18" y="70" fill="#F1F7FF" font-family="Georgia,serif" font-size="26">ACREVIA</text><text x="18" y="98" fill="#A9BCD3" font-family="Arial" font-size="13">Satellite signals · Crop insights · Weather risk</text><text x="18" y="120" fill="#8AA4C2" font-family="Arial" font-size="12">Multilingual knowledge and offline-first tools</text><circle cx="532" cy="27" r="4" fill="#C4B5FD"><animate attributeName="opacity" values=".2;1;.2" dur="3.5s" repeatCount="indefinite"/></circle></g><g transform="translate(616 125)"><rect width="556" height="140" rx="12" fill="#0B1728" stroke="#2563EB"/><path d="M0 2H556" stroke="#67E8F9" stroke-width="2" stroke-dasharray="60 496"><animate attributeName="stroke-dashoffset" values="0;-556" dur="8s" repeatCount="indefinite"/></path><text x="18" y="30" fill="#67E8F9" font-family="monospace" font-size="10">02 / DIGITAL SAFETY EXPLORATION</text><text x="18" y="70" fill="#F1F7FF" font-family="Georgia,serif" font-size="26">AheadGuard AI</text><text x="18" y="98" fill="#A9BCD3" font-family="Arial" font-size="13">AI-assisted online destination risk exploration</text><text x="18" y="120" fill="#8AA4C2" font-family="Arial" font-size="12">A product direction for safer digital decisions</text><circle cx="532" cy="27" r="4" fill="#C4B5FD"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle></g><g transform="translate(28 348)"><rect width="556" height="140" rx="12" fill="#0B1728" stroke="#2563EB"/><path d="M0 2H556" stroke="#67E8F9" stroke-width="2" stroke-dasharray="60 496"><animate attributeName="stroke-dashoffset" values="0;-556" dur="9s" repeatCount="indefinite"/></path><text x="18" y="30" fill="#67E8F9" font-family="monospace" font-size="10">03 / AI PRODUCT IDEATION</text><text x="18" y="70" fill="#F1F7FF" font-family="Georgia,serif" font-size="26">VALTORA</text><text x="18" y="98" fill="#A9BCD3" font-family="Arial" font-size="13">AI startup co-founder experience</text><text x="18" y="120" fill="#8AA4C2" font-family="Arial" font-size="12">Idea research · Product direction · MVP planning</text><circle cx="532" cy="27" r="4" fill="#C4B5FD"><animate attributeName="opacity" values=".2;1;.2" dur="4.5s" repeatCount="indefinite"/></circle></g><g transform="translate(616 348)"><rect width="556" height="140" rx="12" fill="#0B1728" stroke="#2563EB"/><path d="M0 2H556" stroke="#67E8F9" stroke-width="2" stroke-dasharray="60 496"><animate attributeName="stroke-dashoffset" values="0;-556" dur="10s" repeatCount="indefinite"/></path><text x="18" y="30" fill="#67E8F9" font-family="monospace" font-size="10">04 / CLIMATE &amp; GEO DATA</text><text x="18" y="70" fill="#F1F7FF" font-family="Georgia,serif" font-size="26">Climate Twin</text><text x="18" y="98" fill="#A9BCD3" font-family="Arial" font-size="13">Climate digital-twin experiment</text><text x="18" y="120" fill="#8AA4C2" font-family="Arial" font-size="12">Geospatial data · Climate signals · Visualisation</text><circle cx="532" cy="27" r="4" fill="#C4B5FD"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="title desc">
+<title id="title">Selected Gokul projects</title>
+<desc id="desc">Featured products: Pathway, LaunchLens, ACREVIA, and AheadGuard AI.</desc>
+<defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#34D399"/></linearGradient></defs>
+<rect width="1200" height="600" rx="18" fill="#07111F" stroke="#142B46"/>
+<text x="34" y="48" fill="#67E8F9" font-family="monospace" font-size="11" letter-spacing="3">SELECTED WORK / PRODUCTS &amp; SYSTEMS</text>
+<text x="34" y="91" fill="#F1F7FF" font-family="Georgia,serif" font-size="34">Ideas made tangible.</text>
+<g font-family="Arial,sans-serif">
+  <g transform="translate(28 125)">
+    <rect width="556" height="168" rx="12" fill="#0B1728" stroke="#22D3EE" stroke-opacity=".65"/>
+    <path d="M0 2H556" stroke="#67E8F9" stroke-width="2"/>
+    <text x="18" y="32" fill="#67E8F9" font-family="monospace" font-size="10" letter-spacing="1.5">01 / DEVELOPER TOOLING</text>
+    <text x="18" y="78" fill="#F1F7FF" font-family="Georgia,serif" font-size="29">Pathway</text>
+    <text x="18" y="111" fill="#A9BCD3" font-size="14">Repository onboarding &amp; intelligence</text>
+    <text x="18" y="138" fill="#8AA4C2" font-size="12">Scanner · CLI · GitHub Action · Dashboard</text>
+    <circle cx="530" cy="28" r="4" fill="#67E8F9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(616 125)">
+    <rect width="556" height="168" rx="12" fill="#0B1728" stroke="#A78BFA" stroke-opacity=".65"/>
+    <path d="M0 2H556" stroke="#A78BFA" stroke-width="2"/>
+    <text x="18" y="32" fill="#C4B5FD" font-family="monospace" font-size="10" letter-spacing="1.5">02 / WEBSITE QUALITY</text>
+    <text x="18" y="78" fill="#F1F7FF" font-family="Georgia,serif" font-size="29">LaunchLens</text>
+    <text x="18" y="111" fill="#A9BCD3" font-size="14">Performance · Accessibility · SEO</text>
+    <text x="18" y="138" fill="#8AA4C2" font-size="12">Broken links · Mobile · Security</text>
+    <circle cx="530" cy="28" r="4" fill="#C4B5FD"><animate attributeName="opacity" values=".2;1;.2" dur="3.4s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(28 330)">
+    <rect width="556" height="168" rx="12" fill="#0B1728" stroke="#34D399" stroke-opacity=".65"/>
+    <path d="M0 2H556" stroke="#34D399" stroke-width="2"/>
+    <text x="18" y="32" fill="#6EE7B7" font-family="monospace" font-size="10" letter-spacing="1.5">03 / AGRICULTURAL INTELLIGENCE</text>
+    <text x="18" y="78" fill="#F1F7FF" font-family="Georgia,serif" font-size="29">ACREVIA</text>
+    <text x="18" y="111" fill="#A9BCD3" font-size="14">Crop insights · Weather risk · Computer vision</text>
+    <text x="18" y="138" fill="#8AA4C2" font-size="12">Satellite signals · Multilingual knowledge · RAG</text>
+    <circle cx="530" cy="28" r="4" fill="#6EE7B7"><animate attributeName="opacity" values=".2;1;.2" dur="3.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(616 330)">
+    <rect width="556" height="168" rx="12" fill="#0B1728" stroke="#FBBF24" stroke-opacity=".65"/>
+    <path d="M0 2H556" stroke="#FBBF24" stroke-width="2"/>
+    <text x="18" y="32" fill="#FCD34D" font-family="monospace" font-size="10" letter-spacing="1.5">04 / DIGITAL SAFETY</text>
+    <text x="18" y="78" fill="#F1F7FF" font-family="Georgia,serif" font-size="29">AheadGuard AI</text>
+    <text x="18" y="111" fill="#A9BCD3" font-size="14">Pre-action destination investigation</text>
+    <text x="18" y="138" fill="#8AA4C2" font-size="12">Read-only browser · Risk policy · Evidence ledger</text>
+    <circle cx="530" cy="28" r="4" fill="#FCD34D"><animate attributeName="opacity" values=".2;1;.2" dur="4.2s" repeatCount="indefinite"/></circle>
+  </g>
+</g>
+<text x="34" y="555" fill="#8AA4C2" font-family="monospace" font-size="11" letter-spacing="1">AI SYSTEMS  /  DEVELOPER TOOLS  /  REAL-WORLD PRODUCTS</text>
+<path d="M34 570H1166" stroke="url(#edge)" stroke-opacity=".55"/>
+</svg>
