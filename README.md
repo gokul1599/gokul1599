@@ -107,8 +107,6 @@ I'm a Computer Science student at **Scaler School of Technology** and **BITS Pil
 
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-toolkit.svg" width="100%" alt="Languages, frontend, AI and engineering tools"></div>
 
-<div align="center"><img src="./assets/toolkit-cards.svg" width="100%" alt="Technology toolkit grouped by languages, frontend, backend, AI, and engineering"></div>
-
 <details>
   <summary><strong>Technology list</strong></summary>
 
