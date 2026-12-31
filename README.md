@@ -27,6 +27,8 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-about.svg" width="100%" alt="Gokul, Computer Science student at Scaler School of Technology and BITS Pilani"></div>
 
+<div align="center"><img src="./assets/about-principles.svg" width="100%" alt="Build, Learn, Repeat — Gokul Labs working principles"></div>
+
 > **Build → Learn → Repeat.** I like turning difficult ideas into useful software, learning from the engineering behind them, and improving what I ship.
 
 I'm a Computer Science student at **Scaler School of Technology** and **BITS Pilani**, focused on **applied AI, full-stack engineering, and product development**. I build across developer tools, AI-powered products, and real-world problem spaces—from repository intelligence and website quality to agriculture, digital safety, and climate systems.
@@ -37,6 +39,8 @@ I'm a Computer Science student at **Scaler School of Technology** and **BITS Pil
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gkl-section-workbench-v2.svg" width="100%" alt="Current engineering focus"></div>
 
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-workbench.svg" width="100%" alt="Current focus: Pathway, LaunchLens and ACREVIA"></div>
+
+<div align="center"><img src="./assets/workbench-cards.svg" width="100%" alt="Current engineering focus: Pathway, LaunchLens, and ACREVIA"></div>
 
 **Current engineering threads**
 
@@ -105,6 +109,8 @@ I'm a Computer Science student at **Scaler School of Technology** and **BITS Pil
 
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-toolkit.svg" width="100%" alt="Languages, frontend, AI and engineering tools"></div>
 
+<div align="center"><img src="./assets/toolkit-cards.svg" width="100%" alt="Technology toolkit grouped by languages, frontend, backend, AI, and engineering"></div>
+
 <details>
   <summary><strong>Technology list</strong></summary>
 
@@ -124,6 +130,8 @@ I'm a Computer Science student at **Scaler School of Technology** and **BITS Pil
 
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-activity.svg" width="100%" alt="Build log: Learn, Build, Ship, Improve"></div>
 
+<div align="center"><img src="./assets/activity-ribbon.svg" width="100%" alt="Learn, Build, Ship, Improve — engineering activity cycle"></div>
+
 <p align="center">
   <a href="https://github.com/gokul1599">
     <img width="70%" src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/github-stats.svg" alt="GitHub statistics for Gokul">
@@ -142,6 +150,8 @@ I'm a Computer Science student at **Scaler School of Technology** and **BITS Pil
 
 <a id="connect"></a>
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gkl-section-connect-v2.svg" width="100%" alt="Connect with Gokul"></div>
+
+<div align="center"><img src="./assets/connect-panel.svg" width="100%" alt="Connect with Gokul Labs"></div>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-footer.svg" width="100%" alt="Gokul Labs signature — Build, Learn, Repeat">
