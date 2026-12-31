@@ -49,16 +49,46 @@ I'm a Computer Science student at **Scaler School of Technology** and **BITS Pil
 <a id="selected-work"></a>
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gkl-section-projects-v2.svg" width="100%" alt="Selected products and engineering projects"></div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-projects.svg" width="100%" alt="Featured projects: Pathway, LaunchLens, ACREVIA and AheadGuard AI"></div>
+<p align="center"><em>A selection of products, developer tools, and applied-AI experiments.</em></p>
 
-| PROJECT | WHAT IT DOES | LINKS |
-|:--|:--|:--|
-| **Pathway** | Open-source developer onboarding and repository intelligence. Scans repository structure, languages, dependencies, documentation evidence, and setup signals; creates a beginner roadmap and explainable readiness report. Includes a TypeScript core, local/remote CLI, Next.js dashboard, and standalone GitHub Action. **Latest Action release: v0.1.4.** | [Source](https://github.com/gokul1599/pathway) · [GitHub Action](https://github.com/gokul1599/pathway-action) · [Marketplace](https://github.com/marketplace/actions/pathway-repository-intelligence) |
-| **LaunchLens** | Website quality intelligence for performance, accessibility, SEO, broken links, mobile responsiveness, and security configuration. Produces evidence-backed findings and JSON, HTML, and PDF reports; includes a hosted GitHub Action. **Latest hosted Action documented: v1.1.2.** | [Live](https://launchlens-web.vercel.app) · [GitHub](https://github.com/gokul1599/launchlens) · [Marketplace](https://github.com/marketplace/actions/launchlens-hosted-website-quality-scan) |
-| **ACREVIA** | Telangana-first agricultural intelligence for smallholder farmers. Combines crop computer vision, weather-risk modeling, satellite/geospatial signals, multimodal RAG, and expert-supported workflows, with Telugu, English, and Hindi support. | [GitHub](https://github.com/gokul1599/ACREVIA) |
-| **AheadGuard AI** | Pre-action digital safety guardian that investigates unknown destinations and deceptive links using an isolated, read-only browser, observable evidence, deterministic risk policies, action previews, and an evidence ledger. | [Live](https://aheadguard-ai.vercel.app) · [GitHub](https://github.com/gokul1599/AheadGuard-Ai) |
-| **MonsoonVerse** | AI-powered Indian Monsoon digital-twin work: spatiotemporal forecasting, physical scenario simulation, scientific evaluation, and an interactive geospatial dashboard. | [Climate model](https://github.com/gokul1599/climate) · [Dashboard prototype](https://github.com/gokul1599/devforge_climate_twin) |
-| **VALTORA** | AI co-founder platform that turns a startup idea into structured venture work: market intelligence, customer personas, competitor analysis, MVP planning, technical architecture, and launch roadmaps. | [Live](https://valtora-swart.vercel.app) · [GitHub](https://github.com/gokul1599/valtora) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/pathway"><img src="./assets/project-pathway-card.svg" width="100%" alt="Pathway — repository intelligence for faster developer onboarding"></a>
+      <p><strong><a href="https://github.com/gokul1599/pathway">Pathway</a></strong> — Understand an unfamiliar codebase faster. Static repository analysis turns structure, dependencies, documentation, and setup signals into an explainable onboarding roadmap.</p>
+      <p><a href="https://github.com/gokul1599/pathway">Source</a> · <a href="https://github.com/gokul1599/pathway-action">GitHub Action</a> · <a href="https://github.com/marketplace/actions/pathway-repository-intelligence">Marketplace</a> · <a href="https://github.com/gokul1599/pathway-action/releases/latest">v0.1.4</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/launchlens"><img src="./assets/project-launchlens-card.svg" width="100%" alt="LaunchLens — evidence-backed website quality audits"></a>
+      <p><strong><a href="https://github.com/gokul1599/launchlens">LaunchLens</a></strong> — Turn website signals across performance, accessibility, SEO, mobile behaviour, links, and security into practical fixes and reports.</p>
+      <p><a href="https://github.com/gokul1599/launchlens">Source</a> · <a href="https://launchlens-web.vercel.app">Live demo</a> · <a href="https://github.com/marketplace/actions/launchlens-hosted-website-quality-scan">Marketplace</a> · <a href="https://github.com/gokul1599/launchlens/releases/latest">v1.1.2</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/ACREVIA"><img src="./assets/project-acrevia-card.svg" width="100%" alt="ACREVIA — multilingual agricultural intelligence"></a>
+      <p><strong><a href="https://github.com/gokul1599/ACREVIA">ACREVIA</a></strong> — A Telangana-first agricultural intelligence project combining crop computer vision, weather-risk modelling, geospatial signals, multimodal retrieval, and expert-supported workflows.</p>
+      <p><a href="https://github.com/gokul1599/ACREVIA">Source</a> · <a href="https://frontend-gokul1599.vercel.app">Project preview</a> · Telugu / English / Hindi</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/AheadGuard-Ai"><img src="./assets/project-aheadguard-card.svg" width="100%" alt="AheadGuard AI — pre-action digital safety"></a>
+      <p><strong><a href="https://github.com/gokul1599/AheadGuard-Ai">AheadGuard AI</a></strong> — Investigate unfamiliar destinations with isolated, read-only browser inspection, observable evidence, deterministic risk policies, and action previews.</p>
+      <p><a href="https://github.com/gokul1599/AheadGuard-Ai">Source</a> · <a href="https://aheadguard-ai.vercel.app">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/climate"><img src="./assets/project-monsoonverse-card.svg" width="100%" alt="MonsoonVerse — Indian monsoon forecasting and simulation"></a>
+      <p><strong><a href="https://github.com/gokul1599/climate">MonsoonVerse</a></strong> — Reproducible Indian monsoon forecasting and simulation, with machine-learning experiments, controlled scenarios, scientific evaluation, and offline inference.</p>
+      <p><a href="https://github.com/gokul1599/climate">Climate model</a> · <a href="https://github.com/gokul1599/devforge_climate_twin">Dashboard prototype</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gokul1599/valtora"><img src="./assets/project-valtora-card.svg" width="100%" alt="VALTORA — AI venture builder"></a>
+      <p><strong><a href="https://github.com/gokul1599/valtora">VALTORA</a></strong> — An AI co-founder workspace that turns an early startup idea into structured research, customer understanding, MVP planning, technical architecture, and launch preparation.</p>
+      <p><a href="https://github.com/gokul1599/valtora">Source</a> · <a href="https://valtora-swart.vercel.app">Live demo</a></p>
+    </td>
+  </tr>
+</table>
 
 <details>
   <summary><strong>More products and experiments</strong></summary>
@@ -68,7 +98,6 @@ I'm a Computer Science student at **Scaler School of Technology** and **BITS Pil
   - **LifeHub** — Personal productivity workspace for everyday planning and routines. [Live](https://lifehub-sage.vercel.app) · [GitHub](https://github.com/gokul1599/lifehub)
   - **Gokul Labs** — My personal engineering portfolio and project case studies. [Live portfolio](https://gokul-labs.vercel.app) · [Source](https://github.com/gokul1599/Gokul_portfolio)
 </details>
-
 ---
 
 <a id="toolkit"></a>
