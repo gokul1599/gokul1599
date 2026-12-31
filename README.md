@@ -40,8 +40,6 @@ I'm a Computer Science student at **Scaler School of Technology** and **BITS Pil
 
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-workbench.svg" width="100%" alt="Current focus: Pathway, LaunchLens and ACREVIA"></div>
 
-<div align="center"><img src="./assets/workbench-cards.svg" width="100%" alt="Current engineering focus: Pathway, LaunchLens, and ACREVIA"></div>
-
 **Current engineering threads**
 
 - **Pathway:** shipping an open-source repository intelligence tool, its CLI, dashboard, and GitHub Action.
