@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-labelledby="t d">
+<title id="t">Gokul Labs principles — Build, Learn, Repeat</title>
+<desc id="d">Three coordinated dark cards describing the Gokul Labs approach: build useful software, learn through engineering, and repeat through iteration.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1422"/><stop offset="1" stop-color="#11182B"/></linearGradient>
+ <linearGradient id="a1"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#0E7490"/></linearGradient>
+ <linearGradient id="a2"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#6D50A8"/></linearGradient>
+ <linearGradient id="a3"><stop stop-color="#5EEAD4"/><stop offset="1" stop-color="#0F766E"/></linearGradient>
+</defs>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <g transform="translate(2 2)"><rect width="390" height="170" rx="14" fill="url(#bg)" stroke="#22D3EE" stroke-opacity=".42"/><path d="M15 2H375" stroke="url(#a1)" stroke-width="3"/>
+  <text x="22" y="34" fill="#67E8F9" font-family="monospace" font-size="10" font-weight="700" letter-spacing="2.3">01 / BUILD</text>
+  <text x="22" y="82" fill="#F8FAFC" font-size="28" font-weight="700">Make it useful.</text>
+  <text x="22" y="111" fill="#B8C7D8" font-size="14">Turn real problems into working software.</text>
+  <path d="M330 45V117M294 81H366" stroke="#22D3EE" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="318" y="69" width="24" height="24" rx="6" fill="#0C2633" stroke="#67E8F9" stroke-width="2"/>
+ </g>
+ <g transform="translate(405 2)"><rect width="390" height="170" rx="14" fill="url(#bg)" stroke="#A78BFA" stroke-opacity=".42"/><path d="M15 2H375" stroke="url(#a2)" stroke-width="3"/>
+  <text x="22" y="34" fill="#C4B5FD" font-family="monospace" font-size="10" font-weight="700" letter-spacing="2.3">02 / LEARN</text>
+  <text x="22" y="82" fill="#F8FAFC" font-size="28" font-weight="700">Understand deeply.</text>
+  <text x="22" y="111" fill="#B8C7D8" font-size="14">Test assumptions. Follow the evidence.</text>
+  <circle cx="334" cy="80" r="29" fill="none" stroke="#A78BFA" stroke-width="2"/>
+  <circle cx="334" cy="80" r="13" fill="#1E1B3B" stroke="#C4B5FD" stroke-width="2"/>
+  <path d="M355 101L371 117" stroke="#C4B5FD" stroke-width="5" stroke-linecap="round"/>
+ </g>
+ <g transform="translate(808 2)"><rect width="390" height="170" rx="14" fill="url(#bg)" stroke="#5EEAD4" stroke-opacity=".42"/><path d="M15 2H375" stroke="url(#a3)" stroke-width="3"/>
+  <text x="22" y="34" fill="#5EEAD4" font-family="monospace" font-size="10" font-weight="700" letter-spacing="2.3">03 / REPEAT</text>
+  <text x="22" y="82" fill="#F8FAFC" font-size="28" font-weight="700">Improve each cycle.</text>
+  <text x="22" y="111" fill="#B8C7D8" font-size="14">Ship, listen, refine, and keep going.</text>
+  <path d="M316 66C316 47 340 38 357 49C370 58 371 76 359 88" fill="none" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M357 76L360 89L373 85" fill="none" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M359 94C350 113 322 115 310 96" fill="none" stroke="#5EEAD4" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+ </g>
+</g></svg>
