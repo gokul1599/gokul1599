@@ -151,8 +151,6 @@ I'm a Computer Science student at **Scaler School of Technology** and **BITS Pil
 <a id="connect"></a>
 <div align="center"><img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gkl-section-connect-v2.svg" width="100%" alt="Connect with Gokul"></div>
 
-<div align="center"><img src="./assets/connect-panel.svg" width="100%" alt="Connect with Gokul Labs"></div>
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/gokul1599/gokul1599/main/assets/gokul-footer.svg" width="100%" alt="Gokul Labs signature — Build, Learn, Repeat">
   <br><br>
