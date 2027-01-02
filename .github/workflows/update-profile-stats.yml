@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - ".github/workflows/update-profile-stats.yml"
+      - ".github/scripts/update-contribution-count.mjs"
       - "README.md"
   schedule:
     - cron: "17 0 * * *"
@@ -34,6 +35,11 @@ jobs:
           path: assets/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
+
+      - name: Replace repository count with previous calendar-year contributions
+        run: node .github/scripts/update-contribution-count.mjs
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
 
       - name: Commit refreshed stats card
         run: |
